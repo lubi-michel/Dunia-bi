@@ -8,3 +8,9 @@ __pycache__/
 src-tauri/target/
 .env
 *.log
+
+# Sidecar du moteur Python (généré par npm run engine:pack)
+src-tauri/binaries/
+src-tauri/.pyinstaller/
+
+icons-preview.png

@@ -1,6 +1,8 @@
 /** Page Settings : fournisseur IA (Groq / Ollama), test de connexion, thème. */
 import { useEffect, useState } from "react";
-import { Bot, Cloud, HardDrive, Moon, SunMedium } from "lucide-react";
+import { Bot, Cloud, HardDrive, Moon, Settings2, SunMedium } from "lucide-react";
+import { PageHeader } from "@/components/layout/PageHeader";
+import { IconChip } from "@/components/ui/icon-chip";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
@@ -27,7 +29,7 @@ function ProviderCard({
     <Card className={active ? "border-accent/60" : undefined}>
       <CardHeader>
         <CardTitle className="flex items-center gap-2 text-sm">
-          {provider.name === "groq" ? <Cloud className="h-4 w-4 text-accent" /> : <HardDrive className="h-4 w-4 text-accent" />}
+          {provider.name === "groq" ? <IconChip icon={Cloud} /> : <IconChip icon={HardDrive} />}
           {provider.name === "groq" ? "Groq (cloud)" : "Ollama (local)"}
           {active ? <Badge variant="accent">actif</Badge> : null}
         </CardTitle>
@@ -109,10 +111,11 @@ export function SettingsPage() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      <div>
-        <h1 className="text-lg font-semibold">Settings</h1>
-        <p className="text-xs text-muted">Configuration du moteur local et du fournisseur d'intelligence artificielle.</p>
-      </div>
+      <PageHeader
+        icon={Settings2}
+        title="Settings"
+        description="Configuration du moteur local et du fournisseur d'intelligence artificielle."
+      />
 
       {error ? <ErrorNote message={error} /> : null}
 

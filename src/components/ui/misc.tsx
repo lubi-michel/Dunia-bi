@@ -20,11 +20,11 @@ export function Switch({
       onCheckedChange={onCheckedChange}
       disabled={disabled}
       className={cn(
-        "relative h-5 w-9 rounded-full bg-border transition-colors disabled:opacity-50 data-[state=checked]:bg-accent",
+        "relative h-5 w-9 rounded-full bg-border transition-colors disabled:opacity-50 data-[state=checked]:bg-brand",
         className,
       )}
     >
-      <SwitchPrimitive.Thumb className="block h-4 w-4 translate-x-0.5 rounded-full bg-white shadow transition-transform data-[state=checked]:translate-x-4" />
+      <SwitchPrimitive.Thumb className="block h-4 w-4 translate-x-0.5 rounded-full bg-white shadow transition-transform data-[state=checked]:translate-x-4 data-[state=checked]:bg-brand-fg" />
     </SwitchPrimitive.Root>
   );
 }

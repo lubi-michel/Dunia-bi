@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Database, FileUp, RefreshCw, Trash2, Table2 } from "lucide-react";
+import { PageHeader } from "@/components/layout/PageHeader";
+import { IconChip } from "@/components/ui/icon-chip";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -105,7 +107,7 @@ function SchemaCard({ dataset }: { dataset: DatasetMeta }) {
     <Card>
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
-          <Table2 className="h-3.5 w-3.5 text-accent" /> Schéma détecté
+          <IconChip icon={Table2} /> Schéma détecté
         </CardTitle>
       </CardHeader>
       <CardContent>
@@ -180,17 +182,16 @@ export function DataSourcesPage() {
 
   return (
     <div className="mx-auto max-w-5xl space-y-6">
-      <div className="flex items-center justify-between">
-        <div>
-          <h1 className="text-lg font-semibold">Data Sources</h1>
-          <p className="text-xs text-muted">
-            Importez vos CSV : le moteur détecte le schéma, publie une version et le reste du calcul se fait localement.
-          </p>
-        </div>
-        <Button variant="primary" onClick={() => setImportOpen(true)}>
-          <FileUp className="h-4 w-4" /> Importer un CSV
-        </Button>
-      </div>
+      <PageHeader
+        icon={Database}
+        title="Data Sources"
+        description="Importez vos CSV : le moteur détecte le schéma, publie une version et le reste du calcul se fait localement."
+        actions={
+          <Button variant="primary" onClick={() => setImportOpen(true)}>
+            <FileUp className="h-4 w-4" /> Importer un CSV
+          </Button>
+        }
+      />
 
       {error ? <ErrorNote message={error} /> : null}
 

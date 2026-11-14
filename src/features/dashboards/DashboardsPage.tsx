@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import GridLayout, { type Layout } from "react-grid-layout";
-import { Plus, Save, Trash2, PanelRightOpen, PanelRightClose } from "lucide-react";
+import { LayoutDashboard, Plus, Save, Trash2, PanelRightOpen, PanelRightClose } from "lucide-react";
+import { PageHeader } from "@/components/layout/PageHeader";
 import "react-grid-layout/css/styles.css";
 import "react-resizable/css/styles.css";
 import { Button } from "@/components/ui/button";
@@ -104,15 +105,16 @@ export function DashboardsPage() {
   if (!current) {
     return (
       <div className="mx-auto max-w-4xl space-y-6">
-        <div className="flex items-center justify-between">
-          <div>
-            <h1 className="text-lg font-semibold">Dashboards</h1>
-            <p className="text-xs text-muted">Des tableaux de bord composés de widgets recalculés à la volée.</p>
-          </div>
-          <Button variant="primary" onClick={() => setCreateOpen(true)}>
-            <Plus className="h-4 w-4" /> Nouveau dashboard
-          </Button>
-        </div>
+        <PageHeader
+          icon={LayoutDashboard}
+          title="Dashboards"
+          description="Des tableaux de bord composés de widgets recalculés à la volée."
+          actions={
+            <Button variant="primary" onClick={() => setCreateOpen(true)}>
+              <Plus className="h-4 w-4" /> Nouveau dashboard
+            </Button>
+          }
+        />
         {error ? <ErrorNote message={error} /> : null}
         {loading ? (
           <SpinnerBlock />

@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "identifier": "com.dunia.bi",
   "build": {
-    "beforeDevCommand": "npm run dev",
+    "beforeDevCommand": "npm run dev:tauri",
     "devUrl": "http://localhost:3000",
-    "beforeBuildCommand": "npm run build",
+    "beforeBuildCommand": "npm run icons && npm run engine:pack && npm run build",
     "frontendDist": "../dist"
   },
   "app": {
@@ -26,9 +26,7 @@
   "bundle": {
     "active": true,
     "targets": "all",
-    "icon": [
-      "icons/icon.ico",
-      "icons/icon.png"
-    ]
+    "externalBin": ["binaries/dunia-engine"],
+    "icon": ["icons/icon.ico", "icons/icon.png"]
   }
 }

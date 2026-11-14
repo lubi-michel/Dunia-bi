@@ -5,6 +5,7 @@
  */
 import { useEffect, useMemo, useState } from "react";
 import {
+  BarChart3,
   Sparkles,
   Play,
   Wand2,
@@ -12,6 +13,8 @@ import {
   Plus,
   History,
 } from "lucide-react";
+import { PageHeader } from "@/components/layout/PageHeader";
+import { IconChip } from "@/components/ui/icon-chip";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
@@ -26,7 +29,7 @@ import { useDatasetsStore } from "@/stores/datasetsStore";
 import { useDashboardsStore } from "@/stores/dashboardsStore";
 import { Input } from "@/components/ui/input";
 import { formatDate, formatNumber, shortId } from "@/lib/utils";
-import type { AnalysisPlan, WidgetConfig } from "@/types/contracts";
+import { WIDGET_TYPE_LABELS, type AnalysisPlan, type WidgetConfig, type WidgetType } from "@/types/contracts";
 
 const SAMPLE_QUESTIONS = [
   "Quel est le chiffre d'affaires total ?",
@@ -61,6 +64,9 @@ export function AnalysisStudioPage() {
   const [provider, setProvider] = useState<string>("…");
   const [addToDashboardOpen, setAddToDashboardOpen] = useState(false);
   const [widgetDraft, setWidgetDraft] = useState<Partial<WidgetConfig> | null>(null);
+  // Aperçu Pandas du plan + type de graphique conseillé (fournis par le moteur)
+  const [planPandas, setPlanPandas] = useState<string | null>(null);
+  const [planChartType, setPlanChartType] = useState<WidgetType | null>(null);
 
   useEffect(() => {
     void loadDatasets();
@@ -79,6 +85,15 @@ export function AnalysisStudioPage() {
     setPlanJson(plan ? JSON.stringify(plan, null, 2) : "");
   }, [plan]);
 
+  // Le résultat expose l'aperçu Pandas et le type conseillé : on les reprend
+  // aussi quand on recharge une entrée depuis l'historique.
+  useEffect(() => {
+    if (result?.meta) {
+      setPlanPandas(result.meta.pandas ?? null);
+      setPlanChartType(result.meta.chart_type ?? null);
+    }
+  }, [result]);
+
   const dataset = useMemo(
     () => datasets.find((d) => d.dataset_id === datasetId) ?? null,
     [datasets, datasetId],
@@ -96,6 +111,8 @@ export function AnalysisStudioPage() {
     try {
       const response = await engine.generatePlan(question.trim(), datasetId);
       applyPlan(response.plan);
+      setPlanPandas(response.pandas ?? null);
+      setPlanChartType(response.chart_type ?? null);
     } catch (exc) {
       setError(exc instanceof EngineError ? exc.message : String(exc));
     } finally {
@@ -159,25 +176,29 @@ export function AnalysisStudioPage() {
     if (!result || !plan || !dataset) return;
     setWidgetDraft({
       query: plan,
-      type: plan.operation === "kpi" ? "kpi" : plan.operation === "trend" ? "line" : "bar",
+      // Nom par défaut : l'alias de la première métrique, sinon « Analyse »
+      title: plan.metrics?.[0]?.alias || "Analyse",
+      // Type conseillé par le moteur, sinon l'heuristique d'origine
+      type:
+        planChartType ??
+        (plan.operation === "kpi" ? "kpi" : plan.operation === "trend" ? "line" : "bar"),
     });
     setAddToDashboardOpen(true);
   };
 
   return (
     <div className="mx-auto max-w-5xl space-y-6">
-      <div>
-        <h1 className="text-lg font-semibold">Analysis Studio</h1>
-        <p className="text-xs text-muted">
-          Posez une question, le moteur IA produit un plan d'analyse déclaratif — jamais du code exécuté.
-        </p>
-      </div>
+      <PageHeader
+        icon={BarChart3}
+        title="Analysis Studio"
+        description="Posez une question, le moteur IA produit un plan d'analyse déclaratif — jamais du code exécuté."
+      />
 
       {/* Question + dataset */}
       <Card>
         <CardHeader>
           <CardTitle className="flex items-center gap-2">
-            <Sparkles className="h-4 w-4 text-accent" /> Votre question
+            <IconChip icon={Sparkles} /> Votre question
             <Badge variant="accent" className="ml-auto">
               {provider === "groq" ? "Groq" : provider === "ollama" ? "Ollama (local)" : provider}
             </Badge>
@@ -242,6 +263,23 @@ export function AnalysisStudioPage() {
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
+            {planPandas || planChartType ? (
+              <div className="space-y-2 rounded-lg border border-border bg-surface-2 p-3">
+                <div className="flex flex-wrap items-center gap-2">
+                  <Badge variant="accent">Pandas</Badge>
+                  {planChartType ? (
+                    <Badge variant="default">
+                      Graphique conseillé : {WIDGET_TYPE_LABELS[planChartType]}
+                    </Badge>
+                  ) : null}
+                </div>
+                {planPandas ? (
+                  <pre className="overflow-x-auto whitespace-pre text-[11px] leading-relaxed">
+                    {planPandas}
+                  </pre>
+                ) : null}
+              </div>
+            ) : null}
             <Textarea value={planJson} onChange={(e) => setPlanJson(e.target.value)} className="min-h-40" />
             <div className="flex flex-wrap gap-2">
               <Button variant="primary" disabled={executing} onClick={() => void execute()}>
@@ -265,7 +303,7 @@ export function AnalysisStudioPage() {
         <Card className="border-accent/40">
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
-              <MessageSquareText className="h-4 w-4 text-accent" /> Lecture des résultats
+              <IconChip icon={MessageSquareText} /> Lecture des résultats
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -283,6 +321,11 @@ export function AnalysisStudioPage() {
               <Badge variant="success">{formatNumber(result.meta.row_count)} lignes</Badge>
               <Badge variant="default">{result.meta.duration_ms} ms</Badge>
               {result.meta.truncated ? <Badge variant="warning">tronqué</Badge> : null}
+              {result.meta.chart_type ? (
+                <Badge variant="accent">
+                  Graphique conseillé : {WIDGET_TYPE_LABELS[result.meta.chart_type]}
+                </Badge>
+              ) : null}
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -301,7 +344,7 @@ export function AnalysisStudioPage() {
         <Card>
           <CardHeader className="flex-row items-center justify-between space-y-0">
             <CardTitle className="flex items-center gap-2">
-              <History className="h-4 w-4 text-muted" /> Historique
+              <IconChip icon={History} /> Historique
             </CardTitle>
             <Button size="sm" variant="ghost" onClick={clearHistory}>
               Vider
@@ -346,6 +389,18 @@ export function AnalysisStudioPage() {
 
 const NEW_DASHBOARD = "__new__";
 
+const CHART_TYPES: WidgetType[] = [
+  "bar",
+  "line",
+  "pie",
+  "donut",
+  "scatter",
+  "table",
+  "kpi",
+  "heatmap",
+  "histogram",
+];
+
 function AddToDashboardForm({
   datasetId,
   draft,
@@ -359,7 +414,10 @@ function AddToDashboardForm({
 }) {
   const { open, create, addWidget } = useDashboardsStore();
   const [dashboardId, setDashboardId] = useState(summaries[0]?.dashboard_id ?? NEW_DASHBOARD);
-  const [title, setTitle] = useState("Analyse");
+  // Titre par défaut : l'alias de la métrique, sinon « Analyse »
+  const [title, setTitle] = useState(draft.title || "Analyse");
+  // Type de visualisation transmis par le studio (recommandation du moteur)
+  const [type, setType] = useState<WidgetType>(draft.type ?? "bar");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -378,7 +436,7 @@ function AddToDashboardForm({
         contract_version: "1",
         widget_id: shortId("wgt"),
         title: title.trim() || "Analyse",
-        type: draft.type ?? "bar",
+        type,
         dataset_id: datasetId,
         query: {
           operation: plan.operation,
@@ -421,6 +479,12 @@ function AddToDashboardForm({
         ]}
       />
       <Input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Titre du widget" />
+      <Select
+        value={type}
+        onValueChange={(v) => setType(v as WidgetType)}
+        placeholder="Type de visualisation…"
+        options={CHART_TYPES.map((t) => ({ value: t, label: WIDGET_TYPE_LABELS[t] }))}
+      />
       <div className="flex justify-end gap-2">
         <Button variant="ghost" onClick={onDone}>
           Annuler
