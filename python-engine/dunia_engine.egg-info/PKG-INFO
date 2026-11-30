@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: dunia-engine
+Version: 0.1.0
+Summary: Moteur DUNIA BI : Data Service, Analytics & Intelligence Service, Workspace Service
+Requires-Python: >=3.11
+Requires-Dist: pandas>=2.2
+Requires-Dist: numpy>=1.26
+Requires-Dist: pydantic>=2.7
+Requires-Dist: fastapi>=0.111
+Requires-Dist: uvicorn>=0.30
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: httpx>=0.27
+Requires-Dist: pyarrow>=16
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Provides-Extra: ml
+Requires-Dist: scikit-learn>=1.4; extra == "ml"

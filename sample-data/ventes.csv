@@ -1,0 +1,1390 @@
+date,region,produit,canal,quantite,prix_unitaire,chiffre_affaires
+2024-01-01,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,2,89.0,178.0
+2024-01-02,Hauts-de-France,Analytics Pro,Partenaire,1,89.0,89.0
+2024-01-03,Hauts-de-France,Analytics Pro,Web,3,89.0,267.0
+2024-01-04,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,177.0
+2024-01-04,Auvergne-Rhône-Alpes,Data Connect,Vente directe,3,149.0,447.0
+2024-01-05,Occitanie,Data Connect,Web,2,149.0,298.0
+2024-01-05,Île-de-France,Analytics Lite,Partenaire,4,29.0,116.0
+2024-01-05,Occitanie,Analytics Pro,Partenaire,2,89.0,178.0
+2024-01-05,Hauts-de-France,Data Connect,Web,3,149.0,447.0
+2024-01-06,Hauts-de-France,Analytics Pro,Partenaire,1,89.0,48.95
+2024-01-06,Île-de-France,Data Connect,Vente directe,1,149.0,81.95
+2024-01-06,Occitanie,Analytics Lite,Web,1,29.0,15.95
+2024-01-06,Bretagne,Analytics Lite,Vente directe,3,29.0,47.85
+2024-01-07,Occitanie,Analytics Lite,Partenaire,1,29.0,15.95
+2024-01-07,Île-de-France,Analytics Lite,Vente directe,1,29.0,15.95
+2024-01-07,Hauts-de-France,Analytics Lite,Vente directe,1,29.0,15.95
+2024-01-08,Hauts-de-France,Analytics Lite,Web,1,29.0,29.0
+2024-01-08,Île-de-France,Data Connect,Web,3,149.0,447.0
+2024-01-09,Hauts-de-France,Data Connect,Vente directe,2,149.0,298.0
+2024-01-10,Bretagne,Analytics Lite,Partenaire,3,29.0,87.0
+2024-01-10,Hauts-de-France,Studio Plus,Vente directe,3,59.0,177.0
+2024-01-10,Hauts-de-France,Data Connect,Partenaire,3,149.0,447.0
+2024-01-11,Hauts-de-France,Data Connect,Partenaire,3,149.0,447.0
+2024-01-11,Île-de-France,Analytics Pro,Web,7,89.0,623.0
+2024-01-11,Bretagne,Analytics Lite,Vente directe,1,29.0,29.0
+2024-01-11,Bretagne,Analytics Pro,Partenaire,1,89.0,89.0
+2024-01-12,Île-de-France,Data Connect,Vente directe,5,149.0,745.0
+2024-01-12,Hauts-de-France,Analytics Pro,Partenaire,2,89.0,178.0
+2024-01-12,Bretagne,Data Connect,Web,4,149.0,596.0
+2024-01-12,Hauts-de-France,Data Connect,Web,3,149.0,447.0
+2024-01-13,Auvergne-Rhône-Alpes,Data Connect,Web,3,149.0,245.85
+2024-01-14,Hauts-de-France,Analytics Lite,Vente directe,1,29.0,15.95
+2024-01-14,Île-de-France,Analytics Pro,Partenaire,1,89.0,48.95
+2024-01-14,Auvergne-Rhône-Alpes,Data Connect,Web,2,149.0,163.9
+2024-01-15,Île-de-France,Analytics Pro,Vente directe,4,89.0,356.0
+2024-01-15,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,3,29.0,87.0
+2024-01-16,Bretagne,Analytics Lite,Web,2,29.0,58.0
+2024-01-16,Occitanie,Analytics Lite,Partenaire,5,29.0,145.0
+2024-01-16,Île-de-France,Data Connect,Web,1,149.0,149.0
+2024-01-16,Île-de-France,Analytics Lite,Partenaire,3,29.0,87.0
+2024-01-17,Île-de-France,Analytics Lite,Web,2,29.0,58.0
+2024-01-18,Occitanie,Analytics Pro,Web,2,89.0,178.0
+2024-01-19,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,298.0
+2024-01-19,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,2,59.0,118.0
+2024-01-20,Occitanie,Analytics Lite,Partenaire,4,29.0,63.8
+2024-01-20,Bretagne,Studio Plus,Vente directe,4,59.0,129.8
+2024-01-20,Île-de-France,Analytics Pro,Web,1,89.0,48.95
+2024-01-20,Occitanie,Studio Plus,Web,1,59.0,32.45
+2024-01-21,Bretagne,Analytics Lite,Web,3,29.0,47.85
+2024-01-21,Bretagne,Data Connect,Web,4,149.0,327.8
+2024-01-22,Île-de-France,Studio Plus,Web,3,59.0,177.0
+2024-01-23,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,89.0
+2024-01-24,Île-de-France,Studio Plus,Web,1,59.0,59.0
+2024-01-24,Île-de-France,Studio Plus,Partenaire,3,59.0,177.0
+2024-01-24,Occitanie,Data Connect,Partenaire,5,149.0,745.0
+2024-01-24,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,59.0
+2024-01-25,Hauts-de-France,Analytics Lite,Web,4,29.0,116.0
+2024-01-25,Île-de-France,Data Connect,Web,2,149.0,298.0
+2024-01-25,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,59.0
+2024-01-26,Île-de-France,Analytics Lite,Vente directe,2,29.0,58.0
+2024-01-27,Hauts-de-France,Analytics Lite,Web,1,29.0,15.95
+2024-01-28,Bretagne,Analytics Pro,Vente directe,4,89.0,195.8
+2024-01-29,Auvergne-Rhône-Alpes,Data Connect,Partenaire,3,149.0,447.0
+2024-01-29,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,5,59.0,295.0
+2024-01-29,Île-de-France,Data Connect,Web,1,149.0,149.0
+2024-01-30,Île-de-France,Analytics Pro,Vente directe,3,89.0,267.0
+2024-01-30,Occitanie,Analytics Lite,Web,2,29.0,58.0
+2024-01-30,Occitanie,Analytics Lite,Partenaire,2,29.0,58.0
+2024-01-30,Occitanie,Analytics Lite,Vente directe,1,29.0,29.0
+2024-01-31,Île-de-France,Data Connect,Web,3,149.0,447.0
+2024-02-01,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,4,89.0,364.09
+2024-02-01,Hauts-de-France,Data Connect,Web,1,149.0,152.39
+2024-02-01,Occitanie,Data Connect,Vente directe,3,149.0,457.16
+2024-02-02,Île-de-France,Data Connect,Web,4,149.0,609.55
+2024-02-02,Occitanie,Studio Plus,Web,3,59.0,181.02
+2024-02-02,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,304.77
+2024-02-02,Île-de-France,Studio Plus,Web,1,59.0,60.34
+2024-02-03,Hauts-de-France,Analytics Lite,Web,2,29.0,32.62
+2024-02-04,Occitanie,Analytics Lite,Web,2,29.0,32.62
+2024-02-04,Auvergne-Rhône-Alpes,Data Connect,Vente directe,3,149.0,251.44
+2024-02-04,Hauts-de-France,Analytics Lite,Partenaire,2,29.0,32.62
+2024-02-05,Auvergne-Rhône-Alpes,Analytics Lite,Web,1,29.0,29.66
+2024-02-05,Occitanie,Studio Plus,Partenaire,5,59.0,301.7
+2024-02-06,Auvergne-Rhône-Alpes,Data Connect,Vente directe,3,149.0,457.16
+2024-02-06,Bretagne,Analytics Pro,Web,2,89.0,182.05
+2024-02-07,Occitanie,Studio Plus,Partenaire,3,59.0,181.02
+2024-02-07,Bretagne,Analytics Lite,Partenaire,3,29.0,88.98
+2024-02-08,Occitanie,Analytics Pro,Partenaire,5,89.0,455.11
+2024-02-08,Occitanie,Studio Plus,Web,1,59.0,60.34
+2024-02-08,Occitanie,Analytics Pro,Web,1,89.0,91.02
+2024-02-09,Occitanie,Analytics Pro,Partenaire,4,89.0,364.09
+2024-02-09,Bretagne,Analytics Pro,Vente directe,3,89.0,273.07
+2024-02-09,Île-de-France,Analytics Lite,Vente directe,2,29.0,59.32
+2024-02-10,Bretagne,Data Connect,Web,5,149.0,419.06
+2024-02-10,Île-de-France,Data Connect,Vente directe,1,149.0,83.81
+2024-02-11,Bretagne,Data Connect,Partenaire,1,149.0,83.81
+2024-02-11,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,2,59.0,66.38
+2024-02-11,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,1,59.0,33.19
+2024-02-12,Occitanie,Studio Plus,Web,2,59.0,120.68
+2024-02-12,Hauts-de-France,Studio Plus,Vente directe,2,59.0,120.68
+2024-02-12,Auvergne-Rhône-Alpes,Data Connect,Vente directe,1,149.0,152.39
+2024-02-13,Île-de-France,Analytics Lite,Partenaire,3,29.0,88.98
+2024-02-13,Auvergne-Rhône-Alpes,Data Connect,Vente directe,5,149.0,761.93
+2024-02-13,Auvergne-Rhône-Alpes,Data Connect,Web,4,149.0,609.55
+2024-02-13,Bretagne,Analytics Lite,Vente directe,4,29.0,118.64
+2024-02-14,Bretagne,Studio Plus,Vente directe,3,59.0,181.02
+2024-02-15,Île-de-France,Studio Plus,Web,1,59.0,60.34
+2024-02-15,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,181.02
+2024-02-16,Île-de-France,Analytics Pro,Partenaire,1,89.0,91.02
+2024-02-16,Bretagne,Analytics Lite,Vente directe,1,29.0,29.66
+2024-02-16,Hauts-de-France,Data Connect,Vente directe,5,149.0,761.93
+2024-02-16,Hauts-de-France,Studio Plus,Partenaire,2,59.0,120.68
+2024-02-17,Occitanie,Studio Plus,Vente directe,1,59.0,33.19
+2024-02-17,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,99.56
+2024-02-18,Occitanie,Analytics Pro,Partenaire,2,89.0,100.12
+2024-02-18,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,100.12
+2024-02-18,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,32.62
+2024-02-18,Bretagne,Studio Plus,Partenaire,3,59.0,99.56
+2024-02-19,Bretagne,Studio Plus,Vente directe,5,59.0,301.7
+2024-02-19,Hauts-de-France,Analytics Pro,Partenaire,4,89.0,364.09
+2024-02-19,Bretagne,Studio Plus,Partenaire,4,59.0,241.36
+2024-02-19,Bretagne,Analytics Lite,Web,3,29.0,88.98
+2024-02-20,Bretagne,Studio Plus,Vente directe,1,59.0,60.34
+2024-02-20,Bretagne,Analytics Lite,Web,3,29.0,88.98
+2024-02-20,Île-de-France,Analytics Pro,Web,4,89.0,364.09
+2024-02-21,Bretagne,Analytics Lite,Web,1,29.0,29.66
+2024-02-21,Bretagne,Analytics Pro,Partenaire,2,89.0,182.05
+2024-02-21,Bretagne,Data Connect,Partenaire,4,149.0,609.55
+2024-02-21,Île-de-France,Studio Plus,Vente directe,2,59.0,120.68
+2024-02-22,Auvergne-Rhône-Alpes,Data Connect,Vente directe,3,149.0,457.16
+2024-02-23,Auvergne-Rhône-Alpes,Analytics Pro,Web,3,89.0,273.07
+2024-02-24,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,1,29.0,16.31
+2024-02-24,Occitanie,Analytics Pro,Partenaire,2,89.0,100.12
+2024-02-25,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,100.12
+2024-02-25,Hauts-de-France,Analytics Pro,Vente directe,1,89.0,50.06
+2024-02-26,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,60.34
+2024-02-26,Hauts-de-France,Analytics Lite,Web,4,29.0,118.64
+2024-02-26,Occitanie,Analytics Pro,Vente directe,4,89.0,364.09
+2024-02-26,Occitanie,Studio Plus,Web,2,59.0,120.68
+2024-02-27,Île-de-France,Studio Plus,Partenaire,2,59.0,120.68
+2024-02-27,Auvergne-Rhône-Alpes,Data Connect,Partenaire,1,149.0,152.39
+2024-02-27,Hauts-de-France,Analytics Lite,Vente directe,1,29.0,29.66
+2024-02-27,Bretagne,Data Connect,Partenaire,1,149.0,152.39
+2024-02-28,Occitanie,Data Connect,Web,1,149.0,152.39
+2024-02-28,Bretagne,Analytics Pro,Vente directe,2,89.0,182.05
+2024-02-28,Occitanie,Studio Plus,Web,4,59.0,241.36
+2024-02-28,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,181.02
+2024-02-29,Occitanie,Data Connect,Vente directe,2,149.0,304.77
+2024-02-29,Auvergne-Rhône-Alpes,Data Connect,Web,1,149.0,152.39
+2024-02-29,Bretagne,Analytics Lite,Partenaire,2,29.0,59.32
+2024-03-01,Île-de-France,Studio Plus,Web,2,59.0,123.36
+2024-03-01,Auvergne-Rhône-Alpes,Data Connect,Partenaire,1,149.0,155.77
+2024-03-02,Hauts-de-France,Data Connect,Vente directe,2,149.0,171.35
+2024-03-02,Bretagne,Data Connect,Vente directe,1,149.0,85.67
+2024-03-03,Occitanie,Data Connect,Web,2,149.0,171.35
+2024-03-03,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,1,89.0,51.18
+2024-03-03,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,102.35
+2024-03-04,Occitanie,Studio Plus,Vente directe,1,59.0,61.68
+2024-03-04,Occitanie,Data Connect,Web,5,149.0,778.86
+2024-03-05,Occitanie,Analytics Lite,Web,2,29.0,60.64
+2024-03-05,Hauts-de-France,Analytics Lite,Partenaire,2,29.0,60.64
+2024-03-05,Bretagne,Analytics Lite,Web,6,29.0,181.91
+2024-03-06,Auvergne-Rhône-Alpes,Data Connect,Web,1,149.0,155.77
+2024-03-07,Île-de-France,Studio Plus,Web,3,59.0,185.05
+2024-03-07,Île-de-France,Studio Plus,Web,1,59.0,61.68
+2024-03-07,Hauts-de-France,Analytics Lite,Partenaire,3,29.0,90.95
+2024-03-08,Hauts-de-France,Analytics Lite,Vente directe,4,29.0,121.27
+2024-03-09,Bretagne,Studio Plus,Partenaire,4,59.0,135.7
+2024-03-09,Occitanie,Data Connect,Vente directe,5,149.0,428.38
+2024-03-10,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,51.18
+2024-03-11,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,311.55
+2024-03-11,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,186.09
+2024-03-12,Île-de-France,Studio Plus,Web,2,59.0,123.36
+2024-03-12,Occitanie,Data Connect,Vente directe,1,149.0,155.77
+2024-03-12,Occitanie,Studio Plus,Vente directe,3,59.0,185.05
+2024-03-12,Bretagne,Analytics Lite,Web,3,29.0,90.95
+2024-03-13,Île-de-France,Analytics Lite,Web,5,29.0,151.59
+2024-03-13,Occitanie,Analytics Lite,Vente directe,1,29.0,30.32
+2024-03-14,Bretagne,Studio Plus,Partenaire,4,59.0,246.73
+2024-03-14,Bretagne,Studio Plus,Web,4,59.0,246.73
+2024-03-14,Hauts-de-France,Analytics Pro,Partenaire,4,89.0,372.18
+2024-03-15,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,93.05
+2024-03-16,Auvergne-Rhône-Alpes,Data Connect,Partenaire,1,149.0,85.67
+2024-03-17,Auvergne-Rhône-Alpes,Data Connect,Vente directe,1,149.0,85.67
+2024-03-17,Île-de-France,Studio Plus,Partenaire,1,59.0,33.93
+2024-03-17,Bretagne,Data Connect,Partenaire,1,149.0,85.67
+2024-03-17,Occitanie,Data Connect,Partenaire,1,149.0,85.67
+2024-03-18,Bretagne,Data Connect,Vente directe,1,149.0,155.77
+2024-03-18,Occitanie,Analytics Pro,Web,1,89.0,93.05
+2024-03-18,Hauts-de-France,Studio Plus,Web,3,59.0,185.05
+2024-03-18,Occitanie,Studio Plus,Vente directe,2,59.0,123.36
+2024-03-19,Île-de-France,Studio Plus,Web,3,59.0,185.05
+2024-03-19,Bretagne,Data Connect,Vente directe,1,149.0,155.77
+2024-03-19,Île-de-France,Studio Plus,Web,2,59.0,123.36
+2024-03-19,Île-de-France,Analytics Lite,Vente directe,2,29.0,60.64
+2024-03-20,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,93.05
+2024-03-20,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,4,59.0,246.73
+2024-03-20,Hauts-de-France,Data Connect,Vente directe,2,149.0,311.55
+2024-03-20,Bretagne,Data Connect,Web,1,149.0,155.77
+2024-03-21,Bretagne,Analytics Lite,Web,3,29.0,90.95
+2024-03-21,Bretagne,Analytics Lite,Partenaire,3,29.0,90.95
+2024-03-21,Île-de-France,Data Connect,Partenaire,2,149.0,311.55
+2024-03-21,Bretagne,Data Connect,Web,3,149.0,467.32
+2024-03-22,Occitanie,Studio Plus,Partenaire,1,59.0,61.68
+2024-03-22,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,1,59.0,61.68
+2024-03-22,Hauts-de-France,Analytics Lite,Partenaire,3,29.0,90.95
+2024-03-22,Occitanie,Analytics Lite,Vente directe,3,29.0,90.95
+2024-03-23,Bretagne,Studio Plus,Vente directe,1,59.0,33.93
+2024-03-23,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,33.35
+2024-03-23,Île-de-France,Data Connect,Partenaire,3,149.0,257.03
+2024-03-23,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,1,89.0,51.18
+2024-03-24,Bretagne,Analytics Pro,Partenaire,2,89.0,102.35
+2024-03-24,Île-de-France,Data Connect,Partenaire,1,149.0,85.67
+2024-03-25,Bretagne,Data Connect,Vente directe,2,149.0,311.55
+2024-03-25,Occitanie,Analytics Pro,Web,2,89.0,186.09
+2024-03-25,Bretagne,Analytics Pro,Web,2,89.0,186.09
+2024-03-25,Île-de-France,Analytics Pro,Web,1,89.0,93.05
+2024-03-26,Occitanie,Analytics Pro,Partenaire,3,89.0,279.14
+2024-03-26,Bretagne,Data Connect,Vente directe,2,149.0,311.55
+2024-03-26,Auvergne-Rhône-Alpes,Analytics Lite,Web,3,29.0,90.95
+2024-03-27,Hauts-de-France,Studio Plus,Web,2,59.0,123.36
+2024-03-28,Occitanie,Studio Plus,Partenaire,2,59.0,123.36
+2024-03-28,Bretagne,Data Connect,Partenaire,1,149.0,155.77
+2024-03-29,Bretagne,Analytics Pro,Partenaire,1,89.0,93.05
+2024-03-29,Occitanie,Data Connect,Partenaire,2,149.0,311.55
+2024-03-30,Bretagne,Analytics Lite,Partenaire,1,29.0,16.68
+2024-03-30,Hauts-de-France,Analytics Pro,Partenaire,3,89.0,153.53
+2024-03-30,Île-de-France,Data Connect,Vente directe,4,149.0,342.7
+2024-03-31,Île-de-France,Data Connect,Vente directe,5,149.0,428.38
+2024-03-31,Occitanie,Studio Plus,Web,3,59.0,101.78
+2024-03-31,Occitanie,Data Connect,Vente directe,3,149.0,257.03
+2024-03-31,Île-de-France,Analytics Lite,Vente directe,3,29.0,50.02
+2024-04-01,Occitanie,Data Connect,Vente directe,3,149.0,477.48
+2024-04-02,Occitanie,Analytics Pro,Partenaire,2,89.0,190.14
+2024-04-02,Hauts-de-France,Studio Plus,Partenaire,3,59.0,189.07
+2024-04-03,Occitanie,Analytics Lite,Partenaire,3,29.0,92.93
+2024-04-03,Île-de-France,Data Connect,Partenaire,2,149.0,318.32
+2024-04-03,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,95.07
+2024-04-04,Occitanie,Data Connect,Vente directe,4,149.0,636.64
+2024-04-04,Bretagne,Analytics Pro,Partenaire,3,89.0,285.2
+2024-04-04,Occitanie,Data Connect,Web,1,149.0,159.16
+2024-04-04,Bretagne,Analytics Lite,Web,1,29.0,30.98
+2024-04-05,Bretagne,Analytics Lite,Vente directe,1,29.0,30.98
+2024-04-05,Bretagne,Data Connect,Web,1,149.0,159.16
+2024-04-05,Bretagne,Analytics Lite,Web,3,29.0,92.93
+2024-04-06,Hauts-de-France,Analytics Lite,Web,3,29.0,51.11
+2024-04-07,Hauts-de-France,Studio Plus,Partenaire,1,59.0,34.66
+2024-04-07,Bretagne,Analytics Lite,Vente directe,5,29.0,85.19
+2024-04-07,Occitanie,Analytics Pro,Web,3,89.0,156.86
+2024-04-07,Auvergne-Rhône-Alpes,Data Connect,Partenaire,1,149.0,87.54
+2024-04-08,Occitanie,Analytics Lite,Vente directe,3,29.0,92.93
+2024-04-08,Île-de-France,Data Connect,Partenaire,2,149.0,318.32
+2024-04-08,Bretagne,Data Connect,Web,3,149.0,477.48
+2024-04-08,Hauts-de-France,Analytics Lite,Web,3,29.0,92.93
+2024-04-09,Hauts-de-France,Data Connect,Web,3,149.0,477.48
+2024-04-10,Hauts-de-France,Analytics Lite,Web,3,29.0,92.93
+2024-04-11,Hauts-de-France,Data Connect,Web,3,149.0,477.48
+2024-04-11,Auvergne-Rhône-Alpes,Data Connect,Web,1,149.0,159.16
+2024-04-12,Auvergne-Rhône-Alpes,Analytics Lite,Web,5,29.0,154.89
+2024-04-12,Auvergne-Rhône-Alpes,Data Connect,Vente directe,4,149.0,636.64
+2024-04-12,Auvergne-Rhône-Alpes,Data Connect,Vente directe,4,149.0,636.64
+2024-04-13,Île-de-France,Analytics Pro,Partenaire,3,89.0,156.86
+2024-04-13,Île-de-France,Studio Plus,Partenaire,3,59.0,103.99
+2024-04-13,Hauts-de-France,Analytics Lite,Web,1,29.0,17.04
+2024-04-13,Île-de-France,Data Connect,Partenaire,1,149.0,87.54
+2024-04-14,Île-de-France,Studio Plus,Partenaire,3,59.0,103.99
+2024-04-14,Hauts-de-France,Studio Plus,Web,3,59.0,103.99
+2024-04-14,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,3,89.0,156.86
+2024-04-14,Occitanie,Data Connect,Partenaire,1,149.0,87.54
+2024-04-15,Île-de-France,Analytics Pro,Vente directe,4,89.0,380.27
+2024-04-15,Bretagne,Analytics Lite,Partenaire,1,29.0,30.98
+2024-04-15,Bretagne,Studio Plus,Partenaire,4,59.0,252.09
+2024-04-15,Occitanie,Analytics Pro,Partenaire,2,89.0,190.14
+2024-04-16,Île-de-France,Studio Plus,Web,4,59.0,252.09
+2024-04-16,Occitanie,Analytics Pro,Web,3,89.0,285.2
+2024-04-17,Île-de-France,Data Connect,Partenaire,3,149.0,477.48
+2024-04-18,Occitanie,Studio Plus,Vente directe,4,59.0,252.09
+2024-04-18,Occitanie,Data Connect,Web,1,149.0,159.16
+2024-04-18,Île-de-France,Analytics Lite,Partenaire,3,29.0,92.93
+2024-04-19,Occitanie,Analytics Pro,Vente directe,4,89.0,380.27
+2024-04-19,Hauts-de-France,Analytics Lite,Vente directe,3,29.0,92.93
+2024-04-19,Hauts-de-France,Analytics Pro,Vente directe,1,89.0,95.07
+2024-04-20,Occitanie,Analytics Pro,Partenaire,3,89.0,156.86
+2024-04-20,Île-de-France,Data Connect,Web,4,149.0,350.15
+2024-04-20,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,1,29.0,17.04
+2024-04-21,Hauts-de-France,Analytics Pro,Web,2,89.0,104.58
+2024-04-22,Occitanie,Studio Plus,Vente directe,2,59.0,126.05
+2024-04-22,Hauts-de-France,Data Connect,Vente directe,3,149.0,477.48
+2024-04-22,Hauts-de-France,Analytics Pro,Web,3,89.0,285.2
+2024-04-22,Occitanie,Analytics Pro,Partenaire,2,89.0,190.14
+2024-04-23,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,1,59.0,63.02
+2024-04-23,Occitanie,Analytics Pro,Partenaire,2,89.0,190.14
+2024-04-23,Bretagne,Analytics Pro,Vente directe,2,89.0,190.14
+2024-04-23,Île-de-France,Data Connect,Web,5,149.0,795.8
+2024-04-24,Auvergne-Rhône-Alpes,Analytics Pro,Web,4,89.0,380.27
+2024-04-24,Occitanie,Data Connect,Partenaire,3,149.0,477.48
+2024-04-24,Auvergne-Rhône-Alpes,Analytics Pro,Web,5,89.0,475.34
+2024-04-24,Hauts-de-France,Studio Plus,Vente directe,3,59.0,189.07
+2024-04-25,Île-de-France,Data Connect,Partenaire,5,149.0,795.8
+2024-04-25,Bretagne,Analytics Pro,Web,4,89.0,380.27
+2024-04-26,Bretagne,Studio Plus,Partenaire,1,59.0,63.02
+2024-04-26,Bretagne,Analytics Pro,Web,2,89.0,190.14
+2024-04-26,Bretagne,Data Connect,Vente directe,4,149.0,636.64
+2024-04-27,Bretagne,Analytics Pro,Web,5,89.0,261.44
+2024-04-27,Île-de-France,Analytics Lite,Partenaire,1,29.0,17.04
+2024-04-27,Occitanie,Data Connect,Web,3,149.0,262.61
+2024-04-28,Hauts-de-France,Analytics Lite,Vente directe,4,29.0,68.15
+2024-04-28,Occitanie,Analytics Lite,Partenaire,3,29.0,51.11
+2024-04-28,Auvergne-Rhône-Alpes,Analytics Lite,Web,3,29.0,51.11
+2024-04-29,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,3,89.0,285.2
+2024-04-29,Hauts-de-France,Studio Plus,Partenaire,1,59.0,63.02
+2024-04-30,Auvergne-Rhône-Alpes,Data Connect,Partenaire,3,149.0,477.48
+2024-04-30,Occitanie,Analytics Pro,Vente directe,1,89.0,95.07
+2024-04-30,Occitanie,Analytics Pro,Vente directe,3,89.0,285.2
+2024-05-01,Occitanie,Data Connect,Partenaire,2,149.0,325.09
+2024-05-02,Hauts-de-France,Analytics Pro,Vente directe,3,89.0,291.27
+2024-05-03,Île-de-France,Studio Plus,Partenaire,1,59.0,64.36
+2024-05-03,Occitanie,Analytics Lite,Vente directe,1,29.0,31.64
+2024-05-03,Bretagne,Studio Plus,Web,1,59.0,64.36
+2024-05-03,Île-de-France,Data Connect,Vente directe,2,149.0,325.09
+2024-05-04,Bretagne,Analytics Pro,Vente directe,3,89.0,160.2
+2024-05-04,Occitanie,Analytics Lite,Partenaire,4,29.0,69.6
+2024-05-05,Hauts-de-France,Studio Plus,Web,1,59.0,35.4
+2024-05-05,Île-de-France,Data Connect,Partenaire,3,149.0,268.2
+2024-05-05,Occitanie,Analytics Pro,Vente directe,1,89.0,53.4
+2024-05-06,Île-de-France,Data Connect,Vente directe,2,149.0,325.09
+2024-05-06,Bretagne,Analytics Lite,Web,4,29.0,126.55
+2024-05-07,Hauts-de-France,Data Connect,Partenaire,2,149.0,325.09
+2024-05-08,Hauts-de-France,Analytics Lite,Web,1,29.0,31.64
+2024-05-08,Hauts-de-France,Studio Plus,Partenaire,1,59.0,64.36
+2024-05-08,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,194.18
+2024-05-09,Auvergne-Rhône-Alpes,Analytics Lite,Web,3,29.0,94.91
+2024-05-09,Île-de-France,Analytics Lite,Vente directe,5,29.0,158.18
+2024-05-09,Occitanie,Analytics Pro,Vente directe,4,89.0,388.36
+2024-05-09,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,2,29.0,63.27
+2024-05-10,Île-de-France,Studio Plus,Partenaire,2,59.0,128.73
+2024-05-10,Bretagne,Data Connect,Vente directe,2,149.0,325.09
+2024-05-11,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,2,59.0,70.8
+2024-05-11,Bretagne,Analytics Lite,Web,2,29.0,34.8
+2024-05-11,Hauts-de-France,Data Connect,Partenaire,5,149.0,447.0
+2024-05-12,Bretagne,Data Connect,Web,3,149.0,268.2
+2024-05-12,Hauts-de-France,Analytics Lite,Web,1,29.0,17.4
+2024-05-12,Occitanie,Data Connect,Vente directe,4,149.0,357.6
+2024-05-12,Hauts-de-France,Analytics Pro,Web,3,89.0,160.2
+2024-05-13,Hauts-de-France,Analytics Pro,Web,3,89.0,291.27
+2024-05-13,Île-de-France,Studio Plus,Web,1,59.0,64.36
+2024-05-13,Bretagne,Studio Plus,Web,5,59.0,321.82
+2024-05-14,Auvergne-Rhône-Alpes,Data Connect,Partenaire,1,149.0,162.55
+2024-05-14,Île-de-France,Analytics Pro,Vente directe,2,89.0,194.18
+2024-05-14,Auvergne-Rhône-Alpes,Data Connect,Web,3,149.0,487.64
+2024-05-14,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,2,89.0,194.18
+2024-05-15,Hauts-de-France,Studio Plus,Web,5,59.0,321.82
+2024-05-15,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,3,89.0,291.27
+2024-05-15,Île-de-France,Studio Plus,Partenaire,3,59.0,193.09
+2024-05-15,Bretagne,Analytics Lite,Vente directe,2,29.0,63.27
+2024-05-16,Île-de-France,Analytics Pro,Partenaire,3,89.0,291.27
+2024-05-16,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,1,89.0,97.09
+2024-05-16,Île-de-France,Studio Plus,Vente directe,1,59.0,64.36
+2024-05-16,Île-de-France,Data Connect,Vente directe,3,149.0,487.64
+2024-05-17,Hauts-de-France,Analytics Pro,Vente directe,4,89.0,388.36
+2024-05-17,Bretagne,Analytics Pro,Partenaire,1,89.0,97.09
+2024-05-17,Île-de-France,Data Connect,Partenaire,4,149.0,650.18
+2024-05-18,Île-de-France,Data Connect,Vente directe,3,149.0,268.2
+2024-05-19,Île-de-France,Analytics Lite,Partenaire,5,29.0,87.0
+2024-05-19,Bretagne,Data Connect,Vente directe,3,149.0,268.2
+2024-05-19,Auvergne-Rhône-Alpes,Studio Plus,Web,2,59.0,70.8
+2024-05-20,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,193.09
+2024-05-21,Hauts-de-France,Data Connect,Partenaire,3,149.0,487.64
+2024-05-21,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,2,59.0,128.73
+2024-05-21,Île-de-France,Data Connect,Vente directe,5,149.0,812.73
+2024-05-22,Bretagne,Data Connect,Vente directe,3,149.0,487.64
+2024-05-22,Bretagne,Studio Plus,Partenaire,3,59.0,193.09
+2024-05-22,Hauts-de-France,Analytics Lite,Partenaire,1,29.0,31.64
+2024-05-23,Île-de-France,Studio Plus,Partenaire,3,59.0,193.09
+2024-05-24,Occitanie,Data Connect,Partenaire,2,149.0,325.09
+2024-05-24,Hauts-de-France,Studio Plus,Vente directe,3,59.0,193.09
+2024-05-25,Île-de-France,Analytics Lite,Vente directe,2,29.0,34.8
+2024-05-25,Hauts-de-France,Data Connect,Partenaire,1,149.0,89.4
+2024-05-25,Île-de-France,Data Connect,Web,1,149.0,89.4
+2024-05-25,Occitanie,Studio Plus,Vente directe,1,59.0,35.4
+2024-05-26,Bretagne,Analytics Pro,Web,4,89.0,213.6
+2024-05-26,Île-de-France,Analytics Lite,Web,4,29.0,69.6
+2024-05-27,Hauts-de-France,Data Connect,Web,1,149.0,162.55
+2024-05-27,Occitanie,Studio Plus,Partenaire,4,59.0,257.45
+2024-05-27,Hauts-de-France,Studio Plus,Partenaire,3,59.0,193.09
+2024-05-28,Occitanie,Data Connect,Web,1,149.0,162.55
+2024-05-28,Hauts-de-France,Analytics Pro,Partenaire,3,89.0,291.27
+2024-05-28,Occitanie,Analytics Pro,Partenaire,3,89.0,291.27
+2024-05-28,Bretagne,Studio Plus,Web,3,59.0,193.09
+2024-05-29,Île-de-France,Analytics Lite,Partenaire,4,29.0,126.55
+2024-05-30,Occitanie,Studio Plus,Vente directe,5,59.0,321.82
+2024-05-30,Île-de-France,Data Connect,Vente directe,2,149.0,325.09
+2024-05-31,Auvergne-Rhône-Alpes,Data Connect,Partenaire,4,149.0,650.18
+2024-05-31,Île-de-France,Analytics Lite,Web,1,29.0,31.64
+2024-05-31,Occitanie,Analytics Lite,Vente directe,3,29.0,94.91
+2024-06-01,Hauts-de-France,Studio Plus,Web,4,59.0,144.55
+2024-06-01,Bretagne,Analytics Pro,Vente directe,4,89.0,218.05
+2024-06-01,Bretagne,Studio Plus,Vente directe,3,59.0,108.41
+2024-06-02,Bretagne,Analytics Lite,Partenaire,4,29.0,71.05
+2024-06-03,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,64.59
+2024-06-03,Hauts-de-France,Analytics Lite,Web,3,29.0,96.89
+2024-06-03,Hauts-de-France,Analytics Pro,Web,2,89.0,198.23
+2024-06-04,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,4,29.0,129.18
+2024-06-04,Île-de-France,Data Connect,Partenaire,5,149.0,829.66
+2024-06-04,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,1,29.0,32.3
+2024-06-05,Hauts-de-France,Analytics Pro,Vente directe,1,89.0,99.11
+2024-06-05,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,1,29.0,32.3
+2024-06-05,Hauts-de-France,Data Connect,Web,1,149.0,165.93
+2024-06-06,Hauts-de-France,Analytics Pro,Partenaire,4,89.0,396.45
+2024-06-07,Hauts-de-France,Studio Plus,Vente directe,3,59.0,197.11
+2024-06-07,Occitanie,Analytics Pro,Vente directe,1,89.0,99.11
+2024-06-08,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,3,59.0,108.41
+2024-06-08,Île-de-France,Studio Plus,Web,2,59.0,72.28
+2024-06-08,Bretagne,Studio Plus,Partenaire,3,59.0,108.41
+2024-06-09,Occitanie,Analytics Lite,Vente directe,2,29.0,35.52
+2024-06-09,Bretagne,Data Connect,Web,3,149.0,273.79
+2024-06-09,Auvergne-Rhône-Alpes,Data Connect,Partenaire,2,149.0,182.52
+2024-06-09,Occitanie,Analytics Pro,Partenaire,2,89.0,109.02
+2024-06-10,Bretagne,Analytics Lite,Vente directe,3,29.0,96.89
+2024-06-10,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,197.11
+2024-06-11,Hauts-de-France,Data Connect,Partenaire,3,149.0,497.8
+2024-06-11,Occitanie,Studio Plus,Partenaire,3,59.0,197.11
+2024-06-11,Bretagne,Analytics Pro,Web,4,89.0,396.45
+2024-06-12,Île-de-France,Data Connect,Web,3,149.0,497.8
+2024-06-12,Bretagne,Data Connect,Partenaire,1,149.0,165.93
+2024-06-13,Bretagne,Analytics Pro,Web,3,89.0,297.34
+2024-06-14,Bretagne,Data Connect,Web,3,149.0,497.8
+2024-06-14,Occitanie,Analytics Lite,Vente directe,1,29.0,32.3
+2024-06-14,Hauts-de-France,Data Connect,Partenaire,4,149.0,663.73
+2024-06-15,Île-de-France,Analytics Lite,Partenaire,3,29.0,53.29
+2024-06-16,Auvergne-Rhône-Alpes,Data Connect,Web,1,149.0,91.26
+2024-06-16,Hauts-de-France,Studio Plus,Web,2,59.0,72.28
+2024-06-16,Bretagne,Analytics Pro,Vente directe,5,89.0,272.56
+2024-06-17,Hauts-de-France,Analytics Lite,Vente directe,3,29.0,96.89
+2024-06-17,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,2,29.0,64.59
+2024-06-17,Hauts-de-France,Data Connect,Partenaire,4,149.0,663.73
+2024-06-17,Île-de-France,Studio Plus,Partenaire,2,59.0,131.41
+2024-06-18,Bretagne,Analytics Pro,Vente directe,1,89.0,99.11
+2024-06-18,Île-de-France,Data Connect,Vente directe,3,149.0,497.8
+2024-06-18,Occitanie,Studio Plus,Vente directe,1,59.0,65.7
+2024-06-19,Hauts-de-France,Analytics Pro,Partenaire,2,89.0,198.23
+2024-06-19,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,64.59
+2024-06-20,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,4,29.0,129.18
+2024-06-21,Hauts-de-France,Studio Plus,Vente directe,3,59.0,197.11
+2024-06-21,Île-de-France,Studio Plus,Vente directe,4,59.0,262.82
+2024-06-22,Hauts-de-France,Analytics Lite,Partenaire,1,29.0,17.76
+2024-06-22,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,1,59.0,36.14
+2024-06-23,Occitanie,Data Connect,Vente directe,2,149.0,182.52
+2024-06-23,Hauts-de-France,Studio Plus,Partenaire,3,59.0,108.41
+2024-06-23,Occitanie,Analytics Lite,Partenaire,3,29.0,53.29
+2024-06-24,Occitanie,Studio Plus,Partenaire,2,59.0,131.41
+2024-06-24,Hauts-de-France,Analytics Pro,Vente directe,4,89.0,396.45
+2024-06-25,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,4,59.0,262.82
+2024-06-25,Occitanie,Analytics Pro,Vente directe,1,89.0,99.11
+2024-06-25,Occitanie,Analytics Pro,Vente directe,2,89.0,198.23
+2024-06-25,Auvergne-Rhône-Alpes,Studio Plus,Web,4,59.0,262.82
+2024-06-26,Hauts-de-France,Data Connect,Web,4,149.0,663.73
+2024-06-26,Île-de-France,Analytics Lite,Vente directe,4,29.0,129.18
+2024-06-26,Bretagne,Analytics Lite,Partenaire,2,29.0,64.59
+2024-06-27,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,198.23
+2024-06-27,Bretagne,Analytics Lite,Partenaire,1,29.0,32.3
+2024-06-27,Occitanie,Analytics Lite,Partenaire,4,29.0,129.18
+2024-06-27,Île-de-France,Data Connect,Vente directe,1,149.0,165.93
+2024-06-28,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,1,89.0,99.11
+2024-06-28,Bretagne,Analytics Lite,Partenaire,3,29.0,96.89
+2024-06-29,Île-de-France,Data Connect,Web,2,149.0,182.52
+2024-06-29,Occitanie,Data Connect,Partenaire,2,149.0,182.52
+2024-06-30,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,2,59.0,72.28
+2024-06-30,Occitanie,Studio Plus,Web,2,59.0,72.28
+2024-06-30,Occitanie,Studio Plus,Vente directe,5,59.0,180.69
+2024-06-30,Occitanie,Analytics Lite,Vente directe,4,29.0,71.05
+2024-07-01,Hauts-de-France,Analytics Lite,Vente directe,3,29.0,98.86
+2024-07-01,Île-de-France,Studio Plus,Partenaire,3,59.0,201.14
+2024-07-02,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,1,29.0,32.95
+2024-07-03,Bretagne,Analytics Lite,Partenaire,4,29.0,131.82
+2024-07-03,Occitanie,Data Connect,Vente directe,3,149.0,507.95
+2024-07-03,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,202.27
+2024-07-04,Occitanie,Studio Plus,Web,4,59.0,268.18
+2024-07-05,Occitanie,Data Connect,Partenaire,2,149.0,338.64
+2024-07-05,Auvergne-Rhône-Alpes,Analytics Lite,Web,1,29.0,32.95
+2024-07-05,Hauts-de-France,Studio Plus,Partenaire,4,59.0,268.18
+2024-07-05,Hauts-de-France,Studio Plus,Partenaire,4,59.0,268.18
+2024-07-06,Île-de-France,Analytics Lite,Vente directe,2,29.0,36.25
+2024-07-06,Hauts-de-France,Studio Plus,Vente directe,1,59.0,36.88
+2024-07-07,Hauts-de-France,Analytics Pro,Vente directe,3,89.0,166.88
+2024-07-07,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,36.25
+2024-07-07,Bretagne,Analytics Lite,Web,4,29.0,72.5
+2024-07-08,Île-de-France,Studio Plus,Vente directe,5,59.0,335.23
+2024-07-08,Hauts-de-France,Studio Plus,Partenaire,3,59.0,201.14
+2024-07-09,Hauts-de-France,Analytics Pro,Partenaire,1,89.0,101.14
+2024-07-09,Île-de-France,Data Connect,Vente directe,2,149.0,338.64
+2024-07-09,Hauts-de-France,Analytics Lite,Web,1,29.0,32.95
+2024-07-09,Hauts-de-France,Analytics Pro,Web,1,89.0,101.14
+2024-07-10,Île-de-France,Studio Plus,Partenaire,4,59.0,268.18
+2024-07-11,Bretagne,Analytics Lite,Partenaire,3,29.0,98.86
+2024-07-11,Bretagne,Studio Plus,Partenaire,1,59.0,67.05
+2024-07-11,Hauts-de-France,Studio Plus,Web,6,59.0,402.27
+2024-07-11,Île-de-France,Data Connect,Web,4,149.0,677.27
+2024-07-12,Île-de-France,Analytics Lite,Web,2,29.0,65.91
+2024-07-12,Bretagne,Data Connect,Vente directe,2,149.0,338.64
+2024-07-12,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,1,59.0,67.05
+2024-07-12,Auvergne-Rhône-Alpes,Data Connect,Partenaire,2,149.0,338.64
+2024-07-13,Hauts-de-France,Analytics Pro,Web,5,89.0,278.12
+2024-07-13,Auvergne-Rhône-Alpes,Analytics Lite,Web,3,29.0,54.37
+2024-07-14,Île-de-France,Analytics Pro,Web,1,89.0,55.62
+2024-07-15,Bretagne,Studio Plus,Web,3,59.0,201.14
+2024-07-16,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,5,89.0,505.68
+2024-07-16,Hauts-de-France,Data Connect,Vente directe,6,149.0,1015.91
+2024-07-17,Hauts-de-France,Analytics Lite,Web,2,29.0,65.91
+2024-07-17,Occitanie,Studio Plus,Partenaire,3,59.0,201.14
+2024-07-17,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,101.14
+2024-07-18,Île-de-France,Studio Plus,Partenaire,2,59.0,134.09
+2024-07-18,Bretagne,Studio Plus,Partenaire,3,59.0,201.14
+2024-07-18,Occitanie,Analytics Lite,Partenaire,1,29.0,32.95
+2024-07-18,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,3,29.0,98.86
+2024-07-19,Île-de-France,Studio Plus,Vente directe,1,59.0,67.05
+2024-07-19,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,4,59.0,268.18
+2024-07-20,Auvergne-Rhône-Alpes,Data Connect,Partenaire,2,149.0,186.25
+2024-07-20,Île-de-France,Analytics Pro,Vente directe,5,89.0,278.12
+2024-07-21,Occitanie,Analytics Pro,Partenaire,1,89.0,55.62
+2024-07-21,Hauts-de-France,Analytics Pro,Vente directe,3,89.0,166.88
+2024-07-22,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,2,59.0,134.09
+2024-07-22,Auvergne-Rhône-Alpes,Data Connect,Vente directe,3,149.0,507.95
+2024-07-23,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,2,59.0,134.09
+2024-07-24,Occitanie,Studio Plus,Partenaire,4,59.0,268.18
+2024-07-24,Hauts-de-France,Studio Plus,Vente directe,2,59.0,134.09
+2024-07-25,Bretagne,Data Connect,Partenaire,2,149.0,338.64
+2024-07-25,Bretagne,Analytics Pro,Partenaire,4,89.0,404.55
+2024-07-25,Hauts-de-France,Analytics Lite,Web,2,29.0,65.91
+2024-07-26,Occitanie,Analytics Pro,Vente directe,4,89.0,404.55
+2024-07-26,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,2,59.0,134.09
+2024-07-27,Hauts-de-France,Studio Plus,Vente directe,3,59.0,110.62
+2024-07-27,Bretagne,Data Connect,Partenaire,2,149.0,186.25
+2024-07-28,Auvergne-Rhône-Alpes,Data Connect,Web,5,149.0,465.62
+2024-07-28,Île-de-France,Studio Plus,Vente directe,4,59.0,147.5
+2024-07-29,Île-de-France,Analytics Pro,Web,5,89.0,505.68
+2024-07-30,Auvergne-Rhône-Alpes,Analytics Lite,Web,3,29.0,98.86
+2024-07-30,Hauts-de-France,Analytics Lite,Partenaire,2,29.0,65.91
+2024-07-30,Hauts-de-France,Data Connect,Partenaire,4,149.0,677.27
+2024-07-30,Île-de-France,Studio Plus,Web,3,59.0,201.14
+2024-07-31,Hauts-de-France,Analytics Pro,Partenaire,5,89.0,505.68
+2024-07-31,Hauts-de-France,Analytics Pro,Vente directe,3,89.0,303.41
+2024-07-31,Île-de-France,Studio Plus,Web,4,59.0,268.18
+2024-07-31,Auvergne-Rhône-Alpes,Analytics Lite,Web,1,29.0,32.95
+2024-08-01,Occitanie,Data Connect,Partenaire,2,149.0,345.41
+2024-08-01,Hauts-de-France,Studio Plus,Web,4,59.0,273.55
+2024-08-01,Île-de-France,Analytics Lite,Vente directe,2,29.0,67.23
+2024-08-02,Bretagne,Analytics Pro,Partenaire,5,89.0,515.8
+2024-08-03,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,112.84
+2024-08-03,Bretagne,Studio Plus,Vente directe,3,59.0,112.84
+2024-08-03,Île-de-France,Data Connect,Vente directe,1,149.0,94.99
+2024-08-03,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,56.74
+2024-08-04,Occitanie,Data Connect,Vente directe,3,149.0,284.96
+2024-08-04,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,3,89.0,170.21
+2024-08-04,Bretagne,Analytics Pro,Web,4,89.0,226.95
+2024-08-04,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,189.98
+2024-08-05,Bretagne,Studio Plus,Vente directe,2,59.0,136.77
+2024-08-05,Île-de-France,Analytics Lite,Vente directe,1,29.0,33.61
+2024-08-06,Île-de-France,Analytics Pro,Partenaire,3,89.0,309.48
+2024-08-06,Occitanie,Studio Plus,Web,3,59.0,205.16
+2024-08-06,Auvergne-Rhône-Alpes,Data Connect,Partenaire,3,149.0,518.11
+2024-08-07,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,1,59.0,68.39
+2024-08-07,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,4,59.0,273.55
+2024-08-07,Île-de-France,Analytics Pro,Partenaire,3,89.0,309.48
+2024-08-07,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,1,29.0,33.61
+2024-08-08,Occitanie,Data Connect,Web,4,149.0,690.82
+2024-08-08,Occitanie,Analytics Pro,Partenaire,4,89.0,412.64
+2024-08-08,Auvergne-Rhône-Alpes,Analytics Pro,Web,3,89.0,309.48
+2024-08-08,Hauts-de-France,Analytics Lite,Partenaire,1,29.0,33.61
+2024-08-09,Île-de-France,Analytics Pro,Partenaire,3,89.0,309.48
+2024-08-10,Bretagne,Data Connect,Partenaire,3,149.0,284.96
+2024-08-11,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,36.98
+2024-08-12,Occitanie,Studio Plus,Partenaire,3,59.0,205.16
+2024-08-12,Île-de-France,Analytics Lite,Web,3,29.0,100.84
+2024-08-13,Île-de-France,Data Connect,Partenaire,1,149.0,172.7
+2024-08-13,Auvergne-Rhône-Alpes,Data Connect,Vente directe,3,149.0,518.11
+2024-08-13,Île-de-France,Studio Plus,Web,2,59.0,136.77
+2024-08-13,Île-de-France,Data Connect,Partenaire,2,149.0,345.41
+2024-08-14,Occitanie,Studio Plus,Partenaire,3,59.0,205.16
+2024-08-14,Occitanie,Analytics Lite,Partenaire,1,29.0,33.61
+2024-08-14,Bretagne,Analytics Lite,Partenaire,2,29.0,67.23
+2024-08-15,Hauts-de-France,Studio Plus,Web,3,59.0,205.16
+2024-08-15,Bretagne,Data Connect,Partenaire,1,149.0,172.7
+2024-08-15,Hauts-de-France,Analytics Pro,Web,4,89.0,412.64
+2024-08-16,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,4,89.0,412.64
+2024-08-16,Île-de-France,Data Connect,Partenaire,2,149.0,345.41
+2024-08-17,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,2,29.0,36.98
+2024-08-17,Bretagne,Studio Plus,Web,2,59.0,75.23
+2024-08-17,Bretagne,Studio Plus,Vente directe,4,59.0,150.45
+2024-08-17,Hauts-de-France,Studio Plus,Web,2,59.0,75.23
+2024-08-18,Occitanie,Analytics Pro,Web,3,89.0,170.21
+2024-08-18,Hauts-de-France,Analytics Pro,Vente directe,3,89.0,170.21
+2024-08-18,Bretagne,Studio Plus,Web,4,59.0,150.45
+2024-08-19,Occitanie,Analytics Pro,Web,2,89.0,206.32
+2024-08-20,Hauts-de-France,Studio Plus,Vente directe,1,59.0,68.39
+2024-08-20,Occitanie,Analytics Lite,Web,4,29.0,134.45
+2024-08-21,Île-de-France,Analytics Pro,Web,2,89.0,206.32
+2024-08-21,Occitanie,Analytics Lite,Partenaire,6,29.0,201.68
+2024-08-21,Bretagne,Data Connect,Partenaire,2,149.0,345.41
+2024-08-21,Île-de-France,Studio Plus,Partenaire,3,59.0,205.16
+2024-08-22,Île-de-France,Data Connect,Web,3,149.0,518.11
+2024-08-22,Île-de-France,Data Connect,Vente directe,3,149.0,518.11
+2024-08-22,Hauts-de-France,Analytics Lite,Web,5,29.0,168.07
+2024-08-22,Occitanie,Analytics Lite,Vente directe,2,29.0,67.23
+2024-08-23,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,205.16
+2024-08-23,Bretagne,Studio Plus,Web,4,59.0,273.55
+2024-08-23,Île-de-France,Analytics Lite,Vente directe,1,29.0,33.61
+2024-08-23,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,3,29.0,100.84
+2024-08-24,Occitanie,Analytics Pro,Partenaire,3,89.0,170.21
+2024-08-25,Île-de-France,Studio Plus,Partenaire,1,59.0,37.61
+2024-08-25,Hauts-de-France,Studio Plus,Partenaire,1,59.0,37.61
+2024-08-26,Occitanie,Analytics Pro,Partenaire,2,89.0,206.32
+2024-08-26,Occitanie,Studio Plus,Vente directe,1,59.0,68.39
+2024-08-26,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,1,89.0,103.16
+2024-08-26,Occitanie,Analytics Pro,Vente directe,3,89.0,309.48
+2024-08-27,Bretagne,Studio Plus,Vente directe,3,59.0,205.16
+2024-08-27,Bretagne,Analytics Lite,Vente directe,1,29.0,33.61
+2024-08-28,Bretagne,Analytics Lite,Partenaire,2,29.0,67.23
+2024-08-28,Hauts-de-France,Analytics Lite,Web,4,29.0,134.45
+2024-08-29,Bretagne,Analytics Pro,Web,5,89.0,515.8
+2024-08-29,Hauts-de-France,Analytics Lite,Vente directe,4,29.0,134.45
+2024-08-29,Bretagne,Studio Plus,Vente directe,1,59.0,68.39
+2024-08-30,Auvergne-Rhône-Alpes,Studio Plus,Web,2,59.0,136.77
+2024-08-30,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,1,89.0,103.16
+2024-08-30,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,206.32
+2024-08-30,Hauts-de-France,Studio Plus,Vente directe,4,59.0,273.55
+2024-08-31,Occitanie,Analytics Pro,Vente directe,2,89.0,113.48
+2024-09-01,Hauts-de-France,Studio Plus,Web,4,59.0,153.4
+2024-09-02,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,210.36
+2024-09-02,Bretagne,Analytics Pro,Partenaire,1,89.0,105.18
+2024-09-02,Île-de-France,Data Connect,Web,3,149.0,528.27
+2024-09-02,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,68.55
+2024-09-03,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,209.18
+2024-09-03,Hauts-de-France,Analytics Pro,Partenaire,3,89.0,315.55
+2024-09-03,Occitanie,Data Connect,Partenaire,2,149.0,352.18
+2024-09-04,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,210.36
+2024-09-04,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,5,89.0,525.91
+2024-09-04,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,68.55
+2024-09-05,Bretagne,Analytics Lite,Web,3,29.0,102.82
+2024-09-05,Bretagne,Data Connect,Partenaire,1,149.0,176.09
+2024-09-05,Île-de-France,Studio Plus,Partenaire,5,59.0,348.64
+2024-09-06,Bretagne,Data Connect,Partenaire,4,149.0,704.36
+2024-09-06,Île-de-France,Data Connect,Vente directe,1,149.0,176.09
+2024-09-06,Occitanie,Studio Plus,Web,1,59.0,69.73
+2024-09-07,Bretagne,Analytics Lite,Partenaire,5,29.0,94.25
+2024-09-07,Occitanie,Data Connect,Partenaire,2,149.0,193.7
+2024-09-07,Occitanie,Analytics Lite,Vente directe,1,29.0,18.85
+2024-09-07,Île-de-France,Analytics Pro,Web,2,89.0,115.7
+2024-09-08,Bretagne,Analytics Pro,Partenaire,4,89.0,231.4
+2024-09-08,Bretagne,Analytics Pro,Web,4,89.0,231.4
+2024-09-08,Occitanie,Analytics Lite,Web,3,29.0,56.55
+2024-09-08,Occitanie,Data Connect,Web,2,149.0,193.7
+2024-09-09,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,4,29.0,137.09
+2024-09-09,Île-de-France,Analytics Pro,Web,3,89.0,315.55
+2024-09-09,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,2,29.0,68.55
+2024-09-10,Île-de-France,Analytics Pro,Vente directe,3,89.0,315.55
+2024-09-10,Bretagne,Data Connect,Vente directe,4,149.0,704.36
+2024-09-10,Bretagne,Analytics Lite,Web,1,29.0,34.27
+2024-09-10,Île-de-France,Analytics Lite,Web,1,29.0,34.27
+2024-09-11,Occitanie,Data Connect,Web,4,149.0,704.36
+2024-09-11,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,3,59.0,209.18
+2024-09-11,Île-de-France,Analytics Lite,Vente directe,1,29.0,34.27
+2024-09-12,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,1,29.0,34.27
+2024-09-13,Île-de-France,Analytics Lite,Web,3,29.0,102.82
+2024-09-13,Bretagne,Analytics Lite,Partenaire,3,29.0,102.82
+2024-09-13,Occitanie,Studio Plus,Web,1,59.0,69.73
+2024-09-13,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,68.55
+2024-09-14,Occitanie,Analytics Pro,Web,3,89.0,173.55
+2024-09-14,Île-de-France,Analytics Lite,Web,2,29.0,37.7
+2024-09-14,Bretagne,Studio Plus,Web,1,59.0,38.35
+2024-09-15,Île-de-France,Studio Plus,Partenaire,2,59.0,76.7
+2024-09-15,Auvergne-Rhône-Alpes,Data Connect,Partenaire,2,149.0,193.7
+2024-09-16,Bretagne,Data Connect,Web,2,149.0,352.18
+2024-09-16,Hauts-de-France,Analytics Pro,Web,2,89.0,210.36
+2024-09-16,Île-de-France,Analytics Pro,Partenaire,2,89.0,210.36
+2024-09-16,Hauts-de-France,Data Connect,Partenaire,3,149.0,528.27
+2024-09-17,Hauts-de-France,Studio Plus,Web,4,59.0,278.91
+2024-09-17,Île-de-France,Data Connect,Partenaire,3,149.0,528.27
+2024-09-17,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,2,89.0,210.36
+2024-09-17,Bretagne,Data Connect,Vente directe,2,149.0,352.18
+2024-09-18,Auvergne-Rhône-Alpes,Data Connect,Web,2,149.0,352.18
+2024-09-19,Bretagne,Analytics Pro,Web,1,89.0,105.18
+2024-09-19,Auvergne-Rhône-Alpes,Studio Plus,Web,2,59.0,139.45
+2024-09-20,Île-de-France,Analytics Lite,Web,2,29.0,68.55
+2024-09-21,Occitanie,Data Connect,Web,1,149.0,96.85
+2024-09-21,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,193.7
+2024-09-21,Île-de-France,Data Connect,Partenaire,2,149.0,193.7
+2024-09-21,Occitanie,Studio Plus,Vente directe,2,59.0,76.7
+2024-09-22,Île-de-France,Data Connect,Partenaire,2,149.0,193.7
+2024-09-23,Île-de-France,Data Connect,Partenaire,1,149.0,176.09
+2024-09-23,Île-de-France,Analytics Lite,Vente directe,2,29.0,68.55
+2024-09-23,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,3,89.0,315.55
+2024-09-23,Auvergne-Rhône-Alpes,Analytics Pro,Web,5,89.0,525.91
+2024-09-24,Bretagne,Data Connect,Web,3,149.0,528.27
+2024-09-24,Hauts-de-France,Analytics Lite,Vente directe,5,29.0,171.36
+2024-09-24,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,1,59.0,69.73
+2024-09-24,Occitanie,Analytics Lite,Web,1,29.0,34.27
+2024-09-25,Hauts-de-France,Analytics Pro,Vente directe,4,89.0,420.73
+2024-09-25,Île-de-France,Analytics Pro,Partenaire,4,89.0,420.73
+2024-09-25,Bretagne,Analytics Pro,Partenaire,5,89.0,525.91
+2024-09-26,Occitanie,Data Connect,Web,4,149.0,704.36
+2024-09-26,Hauts-de-France,Data Connect,Partenaire,3,149.0,528.27
+2024-09-26,Bretagne,Analytics Lite,Web,1,29.0,34.27
+2024-09-27,Île-de-France,Analytics Lite,Partenaire,3,29.0,102.82
+2024-09-27,Île-de-France,Analytics Pro,Partenaire,3,89.0,315.55
+2024-09-28,Occitanie,Studio Plus,Web,4,59.0,153.4
+2024-09-29,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,1,29.0,18.85
+2024-09-29,Île-de-France,Data Connect,Web,4,149.0,387.4
+2024-09-30,Île-de-France,Studio Plus,Vente directe,2,59.0,139.45
+2024-09-30,Hauts-de-France,Analytics Pro,Web,1,89.0,105.18
+2024-10-01,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,214.41
+2024-10-01,Occitanie,Data Connect,Partenaire,2,149.0,358.95
+2024-10-01,Occitanie,Studio Plus,Partenaire,2,59.0,142.14
+2024-10-01,Auvergne-Rhône-Alpes,Data Connect,Web,1,149.0,179.48
+2024-10-02,Auvergne-Rhône-Alpes,Analytics Lite,Web,3,29.0,104.8
+2024-10-02,Bretagne,Analytics Lite,Partenaire,1,29.0,34.93
+2024-10-03,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,213.2
+2024-10-03,Bretagne,Data Connect,Partenaire,3,149.0,538.43
+2024-10-03,Occitanie,Analytics Pro,Vente directe,5,89.0,536.02
+2024-10-04,Occitanie,Analytics Lite,Web,4,29.0,139.73
+2024-10-05,Île-de-France,Analytics Lite,Vente directe,4,29.0,76.85
+2024-10-06,Auvergne-Rhône-Alpes,Data Connect,Web,2,149.0,197.43
+2024-10-06,Hauts-de-France,Studio Plus,Web,4,59.0,156.35
+2024-10-06,Bretagne,Analytics Pro,Web,1,89.0,58.96
+2024-10-07,Auvergne-Rhône-Alpes,Analytics Pro,Web,5,89.0,536.02
+2024-10-07,Bretagne,Analytics Lite,Partenaire,3,29.0,104.8
+2024-10-08,Île-de-France,Data Connect,Web,3,149.0,538.43
+2024-10-09,Île-de-France,Analytics Lite,Partenaire,2,29.0,69.86
+2024-10-09,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,4,89.0,428.82
+2024-10-09,Bretagne,Studio Plus,Partenaire,3,59.0,213.2
+2024-10-09,Occitanie,Analytics Pro,Web,1,89.0,107.2
+2024-10-10,Occitanie,Data Connect,Partenaire,3,149.0,538.43
+2024-10-10,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,4,29.0,139.73
+2024-10-11,Bretagne,Studio Plus,Vente directe,3,59.0,213.2
+2024-10-11,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,4,59.0,284.27
+2024-10-11,Hauts-de-France,Analytics Lite,Web,3,29.0,104.8
+2024-10-12,Hauts-de-France,Studio Plus,Partenaire,3,59.0,117.26
+2024-10-13,Bretagne,Data Connect,Partenaire,1,149.0,98.71
+2024-10-13,Île-de-France,Analytics Lite,Partenaire,4,29.0,76.85
+2024-10-13,Bretagne,Analytics Pro,Vente directe,3,89.0,176.89
+2024-10-14,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,3,29.0,104.8
+2024-10-14,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,2,89.0,214.41
+2024-10-14,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,71.07
+2024-10-15,Occitanie,Data Connect,Vente directe,5,149.0,897.39
+2024-10-15,Hauts-de-France,Analytics Pro,Vente directe,2,89.0,214.41
+2024-10-16,Bretagne,Analytics Lite,Vente directe,1,29.0,34.93
+2024-10-16,Île-de-France,Data Connect,Web,3,149.0,538.43
+2024-10-17,Hauts-de-France,Analytics Pro,Partenaire,3,89.0,321.61
+2024-10-17,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,214.41
+2024-10-18,Île-de-France,Data Connect,Web,4,149.0,717.91
+2024-10-18,Île-de-France,Analytics Lite,Vente directe,1,29.0,34.93
+2024-10-19,Occitanie,Analytics Pro,Vente directe,1,89.0,58.96
+2024-10-19,Occitanie,Studio Plus,Web,1,59.0,39.09
+2024-10-19,Bretagne,Analytics Lite,Vente directe,2,29.0,38.43
+2024-10-20,Hauts-de-France,Data Connect,Partenaire,4,149.0,394.85
+2024-10-20,Hauts-de-France,Analytics Lite,Web,6,29.0,115.28
+2024-10-20,Auvergne-Rhône-Alpes,Studio Plus,Web,2,59.0,78.18
+2024-10-20,Hauts-de-France,Analytics Pro,Partenaire,5,89.0,294.81
+2024-10-21,Hauts-de-France,Analytics Lite,Web,1,29.0,34.93
+2024-10-22,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,1,59.0,71.07
+2024-10-23,Île-de-France,Analytics Lite,Vente directe,2,29.0,69.86
+2024-10-24,Île-de-France,Studio Plus,Partenaire,4,59.0,284.27
+2024-10-24,Occitanie,Analytics Lite,Web,3,29.0,104.8
+2024-10-24,Île-de-France,Analytics Pro,Partenaire,3,89.0,321.61
+2024-10-25,Bretagne,Studio Plus,Partenaire,5,59.0,355.34
+2024-10-25,Hauts-de-France,Data Connect,Partenaire,2,149.0,358.95
+2024-10-25,Hauts-de-France,Analytics Pro,Vente directe,4,89.0,428.82
+2024-10-25,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,1,29.0,34.93
+2024-10-26,Île-de-France,Analytics Pro,Web,2,89.0,117.93
+2024-10-27,Bretagne,Analytics Lite,Web,4,29.0,76.85
+2024-10-27,Île-de-France,Analytics Pro,Partenaire,1,89.0,58.96
+2024-10-27,Île-de-France,Studio Plus,Partenaire,2,59.0,78.18
+2024-10-28,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,213.2
+2024-10-28,Hauts-de-France,Studio Plus,Vente directe,3,59.0,213.2
+2024-10-29,Bretagne,Data Connect,Vente directe,2,149.0,358.95
+2024-10-29,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,213.2
+2024-10-29,Hauts-de-France,Data Connect,Partenaire,3,149.0,538.43
+2024-10-30,Île-de-France,Analytics Pro,Web,3,89.0,321.61
+2024-10-30,Bretagne,Analytics Lite,Web,1,29.0,34.93
+2024-10-31,Bretagne,Studio Plus,Partenaire,1,59.0,71.07
+2024-10-31,Auvergne-Rhône-Alpes,Data Connect,Partenaire,4,149.0,717.91
+2024-10-31,Occitanie,Studio Plus,Web,3,59.0,213.2
+2024-11-01,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,218.45
+2024-11-01,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,4,89.0,436.91
+2024-11-01,Hauts-de-France,Analytics Pro,Partenaire,4,89.0,436.91
+2024-11-01,Hauts-de-France,Analytics Lite,Web,3,29.0,106.77
+2024-11-02,Bretagne,Studio Plus,Vente directe,5,59.0,199.12
+2024-11-02,Bretagne,Analytics Lite,Partenaire,2,29.0,39.15
+2024-11-02,Île-de-France,Analytics Pro,Vente directe,1,89.0,60.08
+2024-11-02,Île-de-France,Analytics Lite,Partenaire,4,29.0,78.3
+2024-11-03,Auvergne-Rhône-Alpes,Analytics Lite,Web,5,29.0,97.88
+2024-11-03,Île-de-France,Studio Plus,Vente directe,2,59.0,79.65
+2024-11-04,Hauts-de-France,Analytics Lite,Partenaire,4,29.0,142.36
+2024-11-04,Île-de-France,Data Connect,Web,2,149.0,365.73
+2024-11-04,Occitanie,Studio Plus,Vente directe,1,59.0,72.41
+2024-11-04,Île-de-France,Studio Plus,Vente directe,2,59.0,144.82
+2024-11-05,Hauts-de-France,Analytics Pro,Vente directe,2,89.0,218.45
+2024-11-05,Île-de-France,Analytics Pro,Vente directe,3,89.0,327.68
+2024-11-05,Occitanie,Analytics Pro,Partenaire,3,89.0,327.68
+2024-11-05,Bretagne,Data Connect,Vente directe,1,149.0,182.86
+2024-11-06,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,4,59.0,289.64
+2024-11-06,Île-de-France,Studio Plus,Partenaire,3,59.0,217.23
+2024-11-06,Bretagne,Data Connect,Partenaire,2,149.0,365.73
+2024-11-06,Île-de-France,Data Connect,Partenaire,2,149.0,365.73
+2024-11-07,Île-de-France,Data Connect,Web,2,149.0,365.73
+2024-11-07,Occitanie,Analytics Lite,Vente directe,4,29.0,142.36
+2024-11-07,Bretagne,Studio Plus,Vente directe,3,59.0,217.23
+2024-11-08,Bretagne,Analytics Lite,Web,1,29.0,35.59
+2024-11-09,Île-de-France,Studio Plus,Vente directe,3,59.0,119.48
+2024-11-09,Île-de-France,Analytics Lite,Partenaire,1,29.0,19.58
+2024-11-09,Hauts-de-France,Studio Plus,Web,4,59.0,159.3
+2024-11-09,Auvergne-Rhône-Alpes,Analytics Lite,Web,5,29.0,97.88
+2024-11-10,Occitanie,Analytics Lite,Vente directe,3,29.0,58.73
+2024-11-11,Occitanie,Data Connect,Partenaire,3,149.0,548.59
+2024-11-11,Île-de-France,Studio Plus,Web,2,59.0,144.82
+2024-11-12,Hauts-de-France,Studio Plus,Partenaire,2,59.0,144.82
+2024-11-12,Hauts-de-France,Analytics Lite,Partenaire,4,29.0,142.36
+2024-11-12,Auvergne-Rhône-Alpes,Data Connect,Partenaire,2,149.0,365.73
+2024-11-13,Hauts-de-France,Data Connect,Web,3,149.0,548.59
+2024-11-14,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,3,29.0,106.77
+2024-11-14,Île-de-France,Studio Plus,Partenaire,1,59.0,72.41
+2024-11-15,Hauts-de-France,Analytics Lite,Web,2,29.0,71.18
+2024-11-15,Occitanie,Analytics Lite,Vente directe,2,29.0,71.18
+2024-11-16,Bretagne,Studio Plus,Partenaire,5,59.0,199.12
+2024-11-16,Hauts-de-France,Studio Plus,Vente directe,2,59.0,79.65
+2024-11-16,Hauts-de-France,Studio Plus,Web,4,59.0,159.3
+2024-11-17,Occitanie,Data Connect,Partenaire,1,149.0,100.58
+2024-11-18,Île-de-France,Studio Plus,Partenaire,2,59.0,144.82
+2024-11-19,Occitanie,Data Connect,Web,3,149.0,548.59
+2024-11-19,Hauts-de-France,Analytics Lite,Web,2,29.0,71.18
+2024-11-19,Hauts-de-France,Analytics Pro,Partenaire,3,89.0,327.68
+2024-11-20,Île-de-France,Analytics Lite,Vente directe,1,29.0,35.59
+2024-11-20,Bretagne,Studio Plus,Partenaire,4,59.0,289.64
+2024-11-20,Île-de-France,Studio Plus,Vente directe,2,59.0,144.82
+2024-11-21,Hauts-de-France,Data Connect,Vente directe,2,149.0,365.73
+2024-11-21,Occitanie,Studio Plus,Vente directe,2,59.0,144.82
+2024-11-22,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,4,29.0,142.36
+2024-11-22,Bretagne,Analytics Pro,Web,1,89.0,109.23
+2024-11-22,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,365.73
+2024-11-23,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,1,89.0,60.08
+2024-11-23,Occitanie,Analytics Lite,Partenaire,2,29.0,39.15
+2024-11-23,Hauts-de-France,Data Connect,Partenaire,1,149.0,100.58
+2024-11-24,Hauts-de-France,Analytics Pro,Vente directe,1,89.0,60.08
+2024-11-24,Bretagne,Analytics Pro,Web,3,89.0,180.23
+2024-11-24,Occitanie,Analytics Pro,Partenaire,3,89.0,180.23
+2024-11-24,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,60.08
+2024-11-25,Bretagne,Data Connect,Web,1,149.0,182.86
+2024-11-25,Auvergne-Rhône-Alpes,Data Connect,Web,3,149.0,548.59
+2024-11-26,Île-de-France,Data Connect,Web,2,149.0,365.73
+2024-11-26,Occitanie,Studio Plus,Web,2,59.0,144.82
+2024-11-26,Île-de-France,Analytics Lite,Web,2,29.0,71.18
+2024-11-26,Bretagne,Studio Plus,Partenaire,2,59.0,144.82
+2024-11-27,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,2,59.0,144.82
+2024-11-27,Île-de-France,Data Connect,Partenaire,3,149.0,548.59
+2024-11-27,Auvergne-Rhône-Alpes,Analytics Lite,Web,3,29.0,106.77
+2024-11-27,Occitanie,Data Connect,Web,3,149.0,548.59
+2024-11-28,Île-de-France,Studio Plus,Web,1,59.0,72.41
+2024-11-29,Bretagne,Data Connect,Vente directe,2,149.0,365.73
+2024-11-29,Auvergne-Rhône-Alpes,Data Connect,Partenaire,1,149.0,182.86
+2024-11-29,Occitanie,Studio Plus,Web,3,59.0,217.23
+2024-11-30,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,119.48
+2024-11-30,Hauts-de-France,Analytics Pro,Vente directe,3,89.0,180.23
+2024-12-01,Île-de-France,Analytics Pro,Partenaire,1,89.0,61.19
+2024-12-01,Hauts-de-France,Data Connect,Vente directe,4,149.0,409.75
+2024-12-02,Île-de-France,Analytics Pro,Web,1,89.0,111.25
+2024-12-03,Bretagne,Studio Plus,Partenaire,1,59.0,73.75
+2024-12-04,Île-de-France,Data Connect,Partenaire,2,149.0,372.5
+2024-12-05,Hauts-de-France,Analytics Pro,Partenaire,3,89.0,333.75
+2024-12-05,Hauts-de-France,Analytics Lite,Vente directe,1,29.0,36.25
+2024-12-05,Occitanie,Analytics Pro,Web,4,89.0,445.0
+2024-12-05,Occitanie,Analytics Pro,Vente directe,1,89.0,111.25
+2024-12-06,Bretagne,Data Connect,Partenaire,3,149.0,558.75
+2024-12-06,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,4,29.0,145.0
+2024-12-07,Auvergne-Rhône-Alpes,Data Connect,Web,3,149.0,307.31
+2024-12-07,Hauts-de-France,Analytics Pro,Vente directe,1,89.0,61.19
+2024-12-07,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,40.56
+2024-12-07,Occitanie,Analytics Pro,Vente directe,2,89.0,122.38
+2024-12-08,Occitanie,Studio Plus,Partenaire,2,59.0,81.12
+2024-12-08,Île-de-France,Studio Plus,Partenaire,5,59.0,202.81
+2024-12-09,Bretagne,Data Connect,Vente directe,3,149.0,558.75
+2024-12-09,Île-de-France,Analytics Pro,Web,4,89.0,445.0
+2024-12-09,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,4,29.0,145.0
+2024-12-10,Île-de-France,Studio Plus,Partenaire,4,59.0,295.0
+2024-12-10,Auvergne-Rhône-Alpes,Data Connect,Web,2,149.0,372.5
+2024-12-10,Bretagne,Studio Plus,Vente directe,1,59.0,73.75
+2024-12-11,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,221.25
+2024-12-11,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,72.5
+2024-12-11,Hauts-de-France,Studio Plus,Partenaire,2,59.0,147.5
+2024-12-11,Occitanie,Studio Plus,Vente directe,3,59.0,221.25
+2024-12-12,Bretagne,Analytics Lite,Partenaire,4,29.0,145.0
+2024-12-13,Occitanie,Studio Plus,Web,2,59.0,147.5
+2024-12-14,Hauts-de-France,Data Connect,Vente directe,3,149.0,307.31
+2024-12-14,Bretagne,Analytics Pro,Partenaire,1,89.0,61.19
+2024-12-15,Hauts-de-France,Analytics Lite,Vente directe,3,29.0,59.81
+2024-12-15,Hauts-de-France,Analytics Pro,Partenaire,6,89.0,367.13
+2024-12-15,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,121.69
+2024-12-15,Occitanie,Studio Plus,Web,2,59.0,81.12
+2024-12-16,Bretagne,Studio Plus,Web,4,59.0,295.0
+2024-12-16,Bretagne,Analytics Pro,Web,1,89.0,111.25
+2024-12-17,Occitanie,Studio Plus,Web,3,59.0,221.25
+2024-12-17,Bretagne,Studio Plus,Partenaire,2,59.0,147.5
+2024-12-17,Hauts-de-France,Analytics Pro,Vente directe,2,89.0,222.5
+2024-12-17,Hauts-de-France,Analytics Pro,Vente directe,4,89.0,445.0
+2024-12-18,Bretagne,Analytics Lite,Partenaire,1,29.0,36.25
+2024-12-18,Bretagne,Data Connect,Partenaire,4,149.0,745.0
+2024-12-18,Occitanie,Studio Plus,Vente directe,1,59.0,73.75
+2024-12-19,Île-de-France,Analytics Pro,Partenaire,4,89.0,445.0
+2024-12-19,Occitanie,Data Connect,Vente directe,4,149.0,745.0
+2024-12-19,Auvergne-Rhône-Alpes,Data Connect,Partenaire,2,149.0,372.5
+2024-12-19,Bretagne,Analytics Lite,Web,2,29.0,72.5
+2024-12-20,Bretagne,Analytics Lite,Web,4,29.0,145.0
+2024-12-20,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,5,59.0,368.75
+2024-12-20,Hauts-de-France,Data Connect,Web,4,149.0,745.0
+2024-12-21,Hauts-de-France,Studio Plus,Vente directe,3,59.0,121.69
+2024-12-21,Île-de-France,Analytics Lite,Vente directe,3,29.0,59.81
+2024-12-21,Hauts-de-France,Studio Plus,Partenaire,2,59.0,81.12
+2024-12-21,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,39.88
+2024-12-22,Hauts-de-France,Data Connect,Partenaire,2,149.0,204.88
+2024-12-22,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,6,59.0,243.38
+2024-12-22,Occitanie,Studio Plus,Partenaire,2,59.0,81.12
+2024-12-22,Hauts-de-France,Studio Plus,Vente directe,3,59.0,121.69
+2024-12-23,Hauts-de-France,Data Connect,Vente directe,2,149.0,372.5
+2024-12-23,Occitanie,Analytics Lite,Vente directe,3,29.0,108.75
+2024-12-23,Auvergne-Rhône-Alpes,Data Connect,Vente directe,4,149.0,745.0
+2024-12-24,Hauts-de-France,Data Connect,Partenaire,2,149.0,372.5
+2024-12-24,Hauts-de-France,Studio Plus,Partenaire,1,59.0,73.75
+2024-12-25,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,222.5
+2024-12-25,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,222.5
+2024-12-25,Auvergne-Rhône-Alpes,Analytics Lite,Web,5,29.0,181.25
+2024-12-25,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,372.5
+2024-12-26,Hauts-de-France,Data Connect,Web,3,149.0,558.75
+2024-12-27,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,72.5
+2024-12-27,Bretagne,Data Connect,Partenaire,2,149.0,372.5
+2024-12-27,Occitanie,Studio Plus,Vente directe,2,59.0,147.5
+2024-12-27,Hauts-de-France,Analytics Pro,Partenaire,4,89.0,445.0
+2024-12-28,Hauts-de-France,Data Connect,Vente directe,3,149.0,307.31
+2024-12-28,Occitanie,Analytics Lite,Partenaire,3,29.0,59.81
+2024-12-29,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,61.19
+2024-12-29,Hauts-de-France,Analytics Pro,Partenaire,1,89.0,61.19
+2024-12-30,Hauts-de-France,Analytics Lite,Partenaire,4,29.0,145.0
+2024-12-30,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,111.25
+2024-12-31,Hauts-de-France,Data Connect,Web,4,149.0,745.0
+2024-12-31,Occitanie,Data Connect,Web,1,149.0,186.25
+2025-01-01,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,3,29.0,87.0
+2025-01-01,Hauts-de-France,Analytics Pro,Vente directe,3,89.0,267.0
+2025-01-01,Île-de-France,Studio Plus,Partenaire,2,59.0,118.0
+2025-01-02,Occitanie,Analytics Lite,Web,2,29.0,58.0
+2025-01-02,Hauts-de-France,Studio Plus,Vente directe,1,59.0,59.0
+2025-01-03,Hauts-de-France,Analytics Pro,Vente directe,2,89.0,178.0
+2025-01-04,Occitanie,Analytics Pro,Partenaire,1,89.0,48.95
+2025-01-04,Occitanie,Analytics Pro,Web,1,89.0,48.95
+2025-01-05,Bretagne,Studio Plus,Web,4,59.0,129.8
+2025-01-05,Hauts-de-France,Data Connect,Web,3,149.0,245.85
+2025-01-05,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,2,89.0,97.9
+2025-01-06,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,3,89.0,267.0
+2025-01-07,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,4,89.0,356.0
+2025-01-07,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,59.0
+2025-01-07,Occitanie,Studio Plus,Web,1,59.0,59.0
+2025-01-07,Occitanie,Analytics Pro,Vente directe,3,89.0,267.0
+2025-01-08,Occitanie,Analytics Lite,Partenaire,3,29.0,87.0
+2025-01-09,Île-de-France,Studio Plus,Partenaire,1,59.0,59.0
+2025-01-09,Hauts-de-France,Analytics Pro,Web,1,89.0,89.0
+2025-01-09,Île-de-France,Analytics Pro,Partenaire,3,89.0,267.0
+2025-01-09,Occitanie,Analytics Pro,Vente directe,1,89.0,89.0
+2025-01-10,Bretagne,Analytics Pro,Partenaire,2,89.0,178.0
+2025-01-10,Bretagne,Analytics Pro,Web,6,89.0,534.0
+2025-01-10,Hauts-de-France,Analytics Lite,Partenaire,3,29.0,87.0
+2025-01-11,Occitanie,Data Connect,Web,4,149.0,327.8
+2025-01-11,Hauts-de-France,Analytics Lite,Partenaire,3,29.0,47.85
+2025-01-12,Auvergne-Rhône-Alpes,Data Connect,Vente directe,3,149.0,245.85
+2025-01-13,Hauts-de-France,Analytics Lite,Web,1,29.0,29.0
+2025-01-13,Auvergne-Rhône-Alpes,Analytics Lite,Web,4,29.0,116.0
+2025-01-13,Hauts-de-France,Data Connect,Web,3,149.0,447.0
+2025-01-14,Occitanie,Analytics Pro,Vente directe,3,89.0,267.0
+2025-01-14,Hauts-de-France,Analytics Pro,Partenaire,2,89.0,178.0
+2025-01-14,Occitanie,Data Connect,Web,3,149.0,447.0
+2025-01-14,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,4,29.0,116.0
+2025-01-15,Occitanie,Studio Plus,Vente directe,4,59.0,236.0
+2025-01-15,Hauts-de-France,Data Connect,Partenaire,2,149.0,298.0
+2025-01-15,Bretagne,Data Connect,Web,2,149.0,298.0
+2025-01-15,Bretagne,Analytics Pro,Partenaire,2,89.0,178.0
+2025-01-16,Occitanie,Analytics Lite,Partenaire,5,29.0,145.0
+2025-01-16,Bretagne,Studio Plus,Vente directe,1,59.0,59.0
+2025-01-16,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,3,89.0,267.0
+2025-01-17,Hauts-de-France,Data Connect,Web,3,149.0,447.0
+2025-01-18,Île-de-France,Analytics Pro,Web,2,89.0,97.9
+2025-01-18,Hauts-de-France,Analytics Pro,Web,3,89.0,146.85
+2025-01-18,Hauts-de-France,Analytics Pro,Partenaire,1,89.0,48.95
+2025-01-19,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,31.9
+2025-01-19,Auvergne-Rhône-Alpes,Data Connect,Partenaire,3,149.0,245.85
+2025-01-19,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,48.95
+2025-01-19,Hauts-de-France,Analytics Lite,Web,3,29.0,47.85
+2025-01-20,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,4,29.0,116.0
+2025-01-20,Occitanie,Studio Plus,Web,6,59.0,354.0
+2025-01-20,Occitanie,Analytics Lite,Partenaire,3,29.0,87.0
+2025-01-20,Île-de-France,Analytics Lite,Vente directe,1,29.0,29.0
+2025-01-21,Île-de-France,Data Connect,Web,1,149.0,149.0
+2025-01-21,Île-de-France,Data Connect,Vente directe,5,149.0,745.0
+2025-01-22,Bretagne,Data Connect,Vente directe,1,149.0,149.0
+2025-01-22,Occitanie,Studio Plus,Vente directe,2,59.0,118.0
+2025-01-22,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,89.0
+2025-01-23,Occitanie,Data Connect,Partenaire,2,149.0,298.0
+2025-01-23,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,177.0
+2025-01-23,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,58.0
+2025-01-23,Occitanie,Data Connect,Vente directe,3,149.0,447.0
+2025-01-24,Bretagne,Analytics Lite,Partenaire,3,29.0,87.0
+2025-01-25,Hauts-de-France,Studio Plus,Web,2,59.0,64.9
+2025-01-26,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,48.95
+2025-01-26,Hauts-de-France,Analytics Lite,Web,2,29.0,31.9
+2025-01-26,Île-de-France,Analytics Lite,Web,2,29.0,31.9
+2025-01-26,Bretagne,Data Connect,Vente directe,4,149.0,327.8
+2025-01-27,Île-de-France,Data Connect,Web,2,149.0,298.0
+2025-01-28,Bretagne,Studio Plus,Vente directe,3,59.0,177.0
+2025-01-28,Hauts-de-France,Analytics Lite,Web,2,29.0,58.0
+2025-01-28,Bretagne,Data Connect,Vente directe,4,149.0,596.0
+2025-01-28,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,4,89.0,356.0
+2025-01-29,Hauts-de-France,Analytics Lite,Vente directe,3,29.0,87.0
+2025-01-29,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,3,59.0,177.0
+2025-01-29,Hauts-de-France,Analytics Pro,Web,4,89.0,356.0
+2025-01-29,Île-de-France,Analytics Pro,Partenaire,5,89.0,445.0
+2025-01-30,Bretagne,Analytics Pro,Vente directe,4,89.0,356.0
+2025-01-30,Occitanie,Studio Plus,Web,1,59.0,59.0
+2025-01-31,Bretagne,Analytics Lite,Partenaire,4,29.0,116.0
+2025-01-31,Bretagne,Analytics Pro,Web,2,89.0,178.0
+2025-01-31,Île-de-France,Data Connect,Partenaire,1,149.0,149.0
+2025-01-31,Occitanie,Studio Plus,Web,3,59.0,177.0
+2025-02-01,Île-de-France,Analytics Pro,Partenaire,2,89.0,100.12
+2025-02-02,Bretagne,Data Connect,Partenaire,2,149.0,167.62
+2025-02-02,Occitanie,Analytics Pro,Partenaire,4,89.0,200.25
+2025-02-03,Hauts-de-France,Data Connect,Partenaire,4,149.0,609.55
+2025-02-03,Hauts-de-France,Studio Plus,Partenaire,3,59.0,181.02
+2025-02-03,Occitanie,Analytics Lite,Vente directe,1,29.0,29.66
+2025-02-03,Occitanie,Studio Plus,Vente directe,2,59.0,120.68
+2025-02-04,Île-de-France,Analytics Lite,Vente directe,4,29.0,118.64
+2025-02-04,Auvergne-Rhône-Alpes,Analytics Lite,Web,1,29.0,29.66
+2025-02-04,Hauts-de-France,Analytics Lite,Partenaire,3,29.0,88.98
+2025-02-04,Île-de-France,Data Connect,Web,3,149.0,457.16
+2025-02-05,Île-de-France,Analytics Pro,Web,1,89.0,91.02
+2025-02-05,Île-de-France,Studio Plus,Partenaire,4,59.0,241.36
+2025-02-05,Occitanie,Analytics Lite,Web,2,29.0,59.32
+2025-02-05,Bretagne,Analytics Pro,Vente directe,2,89.0,182.05
+2025-02-06,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,91.02
+2025-02-06,Hauts-de-France,Studio Plus,Partenaire,2,59.0,120.68
+2025-02-06,Île-de-France,Analytics Lite,Vente directe,3,29.0,88.98
+2025-02-07,Île-de-France,Analytics Lite,Web,2,29.0,59.32
+2025-02-07,Occitanie,Analytics Pro,Partenaire,1,89.0,91.02
+2025-02-08,Île-de-France,Studio Plus,Vente directe,2,59.0,66.38
+2025-02-08,Île-de-France,Analytics Pro,Vente directe,3,89.0,150.19
+2025-02-08,Hauts-de-France,Data Connect,Partenaire,2,149.0,167.62
+2025-02-09,Auvergne-Rhône-Alpes,Data Connect,Vente directe,1,149.0,83.81
+2025-02-09,Île-de-France,Analytics Lite,Partenaire,1,29.0,16.31
+2025-02-09,Bretagne,Analytics Lite,Vente directe,3,29.0,48.94
+2025-02-10,Île-de-France,Analytics Pro,Vente directe,1,89.0,91.02
+2025-02-11,Bretagne,Data Connect,Partenaire,2,149.0,304.77
+2025-02-11,Bretagne,Studio Plus,Vente directe,3,59.0,181.02
+2025-02-11,Hauts-de-France,Studio Plus,Web,1,59.0,60.34
+2025-02-12,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,2,89.0,182.05
+2025-02-12,Occitanie,Analytics Lite,Partenaire,4,29.0,118.64
+2025-02-12,Occitanie,Data Connect,Web,2,149.0,304.77
+2025-02-12,Île-de-France,Data Connect,Partenaire,2,149.0,304.77
+2025-02-13,Occitanie,Analytics Pro,Partenaire,2,89.0,182.05
+2025-02-13,Hauts-de-France,Analytics Lite,Partenaire,2,29.0,59.32
+2025-02-13,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,5,29.0,148.3
+2025-02-14,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,2,29.0,59.32
+2025-02-14,Hauts-de-France,Analytics Lite,Partenaire,3,29.0,88.98
+2025-02-15,Île-de-France,Analytics Pro,Web,5,89.0,250.31
+2025-02-15,Hauts-de-France,Studio Plus,Web,1,59.0,33.19
+2025-02-16,Hauts-de-France,Data Connect,Partenaire,1,149.0,83.81
+2025-02-16,Hauts-de-France,Studio Plus,Partenaire,5,59.0,165.94
+2025-02-16,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,1,59.0,33.19
+2025-02-16,Auvergne-Rhône-Alpes,Data Connect,Web,1,149.0,83.81
+2025-02-17,Hauts-de-France,Studio Plus,Web,4,59.0,241.36
+2025-02-17,Auvergne-Rhône-Alpes,Data Connect,Partenaire,1,149.0,152.39
+2025-02-17,Hauts-de-France,Analytics Pro,Partenaire,4,89.0,364.09
+2025-02-17,Auvergne-Rhône-Alpes,Data Connect,Partenaire,2,149.0,304.77
+2025-02-18,Occitanie,Data Connect,Vente directe,2,149.0,304.77
+2025-02-19,Bretagne,Analytics Lite,Vente directe,2,29.0,59.32
+2025-02-19,Occitanie,Data Connect,Web,2,149.0,304.77
+2025-02-19,Occitanie,Studio Plus,Partenaire,1,59.0,60.34
+2025-02-20,Bretagne,Data Connect,Web,3,149.0,457.16
+2025-02-20,Île-de-France,Analytics Lite,Vente directe,5,29.0,148.3
+2025-02-20,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,304.77
+2025-02-20,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,181.02
+2025-02-21,Bretagne,Analytics Lite,Partenaire,2,29.0,59.32
+2025-02-22,Hauts-de-France,Data Connect,Vente directe,3,149.0,251.44
+2025-02-22,Bretagne,Analytics Pro,Web,1,89.0,50.06
+2025-02-23,Île-de-France,Analytics Pro,Partenaire,3,89.0,150.19
+2025-02-23,Occitanie,Data Connect,Partenaire,4,149.0,335.25
+2025-02-24,Occitanie,Data Connect,Vente directe,2,149.0,304.77
+2025-02-24,Hauts-de-France,Analytics Lite,Vente directe,4,29.0,118.64
+2025-02-24,Occitanie,Analytics Lite,Vente directe,4,29.0,118.64
+2025-02-25,Île-de-France,Studio Plus,Partenaire,2,59.0,120.68
+2025-02-25,Auvergne-Rhône-Alpes,Data Connect,Vente directe,1,149.0,152.39
+2025-02-25,Bretagne,Data Connect,Vente directe,3,149.0,457.16
+2025-02-25,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,181.02
+2025-02-26,Occitanie,Data Connect,Vente directe,2,149.0,304.77
+2025-02-26,Bretagne,Data Connect,Partenaire,2,149.0,304.77
+2025-02-27,Hauts-de-France,Data Connect,Vente directe,1,149.0,152.39
+2025-02-27,Île-de-France,Studio Plus,Web,2,59.0,120.68
+2025-02-27,Occitanie,Analytics Lite,Vente directe,3,29.0,88.98
+2025-02-27,Île-de-France,Analytics Pro,Web,3,89.0,273.07
+2025-02-28,Île-de-France,Analytics Pro,Partenaire,4,89.0,364.09
+2025-02-28,Île-de-France,Analytics Pro,Vente directe,4,89.0,364.09
+2025-02-28,Occitanie,Studio Plus,Web,4,59.0,241.36
+2025-02-28,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,59.32
+2025-03-01,Île-de-France,Analytics Pro,Vente directe,1,89.0,51.18
+2025-03-01,Bretagne,Data Connect,Partenaire,3,149.0,257.03
+2025-03-02,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,2,59.0,67.85
+2025-03-02,Hauts-de-France,Analytics Lite,Partenaire,1,29.0,16.68
+2025-03-02,Occitanie,Data Connect,Partenaire,2,149.0,171.35
+2025-03-03,Occitanie,Analytics Pro,Web,1,89.0,93.05
+2025-03-03,Île-de-France,Data Connect,Web,3,149.0,467.32
+2025-03-04,Bretagne,Data Connect,Partenaire,2,149.0,311.55
+2025-03-04,Île-de-France,Data Connect,Partenaire,4,149.0,623.09
+2025-03-05,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,3,29.0,90.95
+2025-03-05,Bretagne,Studio Plus,Web,1,59.0,61.68
+2025-03-05,Bretagne,Analytics Lite,Web,2,29.0,60.64
+2025-03-06,Bretagne,Analytics Pro,Vente directe,1,89.0,93.05
+2025-03-06,Hauts-de-France,Analytics Lite,Vente directe,1,29.0,30.32
+2025-03-06,Occitanie,Data Connect,Vente directe,2,149.0,311.55
+2025-03-07,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,185.05
+2025-03-07,Bretagne,Analytics Pro,Vente directe,3,89.0,279.14
+2025-03-07,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,2,59.0,123.36
+2025-03-08,Île-de-France,Analytics Lite,Vente directe,4,29.0,66.7
+2025-03-09,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,4,29.0,66.7
+2025-03-10,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,186.09
+2025-03-10,Bretagne,Analytics Lite,Partenaire,3,29.0,90.95
+2025-03-10,Occitanie,Studio Plus,Partenaire,3,59.0,185.05
+2025-03-10,Auvergne-Rhône-Alpes,Analytics Pro,Web,1,89.0,93.05
+2025-03-11,Île-de-France,Studio Plus,Vente directe,5,59.0,308.41
+2025-03-11,Occitanie,Studio Plus,Partenaire,4,59.0,246.73
+2025-03-11,Île-de-France,Analytics Pro,Vente directe,5,89.0,465.23
+2025-03-12,Île-de-France,Studio Plus,Web,3,59.0,185.05
+2025-03-12,Île-de-France,Studio Plus,Vente directe,1,59.0,61.68
+2025-03-13,Occitanie,Studio Plus,Web,1,59.0,61.68
+2025-03-13,Hauts-de-France,Analytics Pro,Vente directe,5,89.0,465.23
+2025-03-14,Occitanie,Data Connect,Web,1,149.0,155.77
+2025-03-15,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,3,89.0,153.53
+2025-03-15,Occitanie,Studio Plus,Vente directe,2,59.0,67.85
+2025-03-16,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,101.78
+2025-03-17,Île-de-France,Studio Plus,Web,2,59.0,123.36
+2025-03-18,Île-de-France,Studio Plus,Vente directe,2,59.0,123.36
+2025-03-18,Île-de-France,Data Connect,Web,7,149.0,1090.41
+2025-03-19,Hauts-de-France,Analytics Lite,Web,1,29.0,30.32
+2025-03-19,Hauts-de-France,Analytics Lite,Vente directe,1,29.0,30.32
+2025-03-19,Bretagne,Data Connect,Vente directe,3,149.0,467.32
+2025-03-20,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,2,89.0,186.09
+2025-03-20,Bretagne,Analytics Pro,Vente directe,1,89.0,93.05
+2025-03-21,Hauts-de-France,Data Connect,Web,1,149.0,155.77
+2025-03-21,Occitanie,Data Connect,Vente directe,2,149.0,311.55
+2025-03-21,Hauts-de-France,Studio Plus,Web,2,59.0,123.36
+2025-03-21,Hauts-de-France,Analytics Pro,Web,5,89.0,465.23
+2025-03-22,Bretagne,Data Connect,Web,3,149.0,257.03
+2025-03-22,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,33.93
+2025-03-22,Île-de-France,Data Connect,Vente directe,3,149.0,257.03
+2025-03-22,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,1,59.0,33.93
+2025-03-23,Occitanie,Analytics Lite,Web,2,29.0,33.35
+2025-03-23,Hauts-de-France,Analytics Pro,Vente directe,2,89.0,102.35
+2025-03-23,Auvergne-Rhône-Alpes,Analytics Pro,Web,6,89.0,307.05
+2025-03-23,Île-de-France,Analytics Lite,Partenaire,3,29.0,50.02
+2025-03-24,Bretagne,Analytics Pro,Vente directe,4,89.0,372.18
+2025-03-24,Hauts-de-France,Studio Plus,Vente directe,3,59.0,185.05
+2025-03-25,Île-de-France,Analytics Pro,Web,1,89.0,93.05
+2025-03-25,Bretagne,Analytics Lite,Web,4,29.0,121.27
+2025-03-25,Hauts-de-France,Studio Plus,Vente directe,3,59.0,185.05
+2025-03-26,Île-de-France,Data Connect,Vente directe,2,149.0,311.55
+2025-03-26,Occitanie,Data Connect,Web,1,149.0,155.77
+2025-03-26,Hauts-de-France,Analytics Lite,Web,2,29.0,60.64
+2025-03-26,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,186.09
+2025-03-27,Hauts-de-France,Analytics Lite,Vente directe,1,29.0,30.32
+2025-03-27,Hauts-de-France,Studio Plus,Partenaire,2,59.0,123.36
+2025-03-28,Île-de-France,Studio Plus,Web,1,59.0,61.68
+2025-03-28,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,1,29.0,30.32
+2025-03-28,Occitanie,Studio Plus,Partenaire,2,59.0,123.36
+2025-03-28,Bretagne,Data Connect,Vente directe,3,149.0,467.32
+2025-03-29,Hauts-de-France,Analytics Lite,Vente directe,1,29.0,16.68
+2025-03-29,Occitanie,Analytics Lite,Partenaire,1,29.0,16.68
+2025-03-29,Bretagne,Studio Plus,Partenaire,4,59.0,135.7
+2025-03-30,Hauts-de-France,Analytics Pro,Web,4,89.0,204.7
+2025-03-31,Occitanie,Analytics Pro,Web,2,89.0,186.09
+2025-03-31,Occitanie,Analytics Lite,Vente directe,3,29.0,90.95
+2025-03-31,Île-de-France,Analytics Lite,Web,2,29.0,60.64
+2025-04-01,Hauts-de-France,Data Connect,Web,3,149.0,477.48
+2025-04-01,Occitanie,Analytics Lite,Partenaire,3,29.0,92.93
+2025-04-01,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,95.07
+2025-04-01,Occitanie,Analytics Pro,Partenaire,2,89.0,190.14
+2025-04-02,Hauts-de-France,Studio Plus,Web,3,59.0,189.07
+2025-04-02,Île-de-France,Data Connect,Vente directe,1,149.0,159.16
+2025-04-03,Occitanie,Analytics Pro,Partenaire,3,89.0,285.2
+2025-04-03,Bretagne,Studio Plus,Web,1,59.0,63.02
+2025-04-03,Île-de-France,Analytics Lite,Vente directe,2,29.0,61.95
+2025-04-03,Île-de-France,Studio Plus,Partenaire,1,59.0,63.02
+2025-04-04,Hauts-de-France,Data Connect,Vente directe,2,149.0,318.32
+2025-04-05,Île-de-France,Analytics Lite,Vente directe,2,29.0,34.08
+2025-04-05,Hauts-de-France,Studio Plus,Vente directe,5,59.0,173.31
+2025-04-06,Bretagne,Analytics Lite,Partenaire,2,29.0,34.08
+2025-04-07,Hauts-de-France,Analytics Lite,Vente directe,3,29.0,92.93
+2025-04-07,Hauts-de-France,Analytics Pro,Partenaire,3,89.0,285.2
+2025-04-07,Auvergne-Rhône-Alpes,Data Connect,Web,4,149.0,636.64
+2025-04-07,Hauts-de-France,Studio Plus,Web,3,59.0,189.07
+2025-04-08,Hauts-de-France,Studio Plus,Vente directe,2,59.0,126.05
+2025-04-08,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,61.95
+2025-04-08,Hauts-de-France,Data Connect,Web,3,149.0,477.48
+2025-04-08,Bretagne,Analytics Pro,Partenaire,1,89.0,95.07
+2025-04-09,Île-de-France,Data Connect,Partenaire,3,149.0,477.48
+2025-04-09,Occitanie,Analytics Lite,Vente directe,4,29.0,123.91
+2025-04-09,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,63.02
+2025-04-10,Île-de-France,Analytics Lite,Web,1,29.0,30.98
+2025-04-10,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,3,89.0,285.2
+2025-04-10,Occitanie,Analytics Pro,Vente directe,4,89.0,380.27
+2025-04-11,Auvergne-Rhône-Alpes,Data Connect,Vente directe,2,149.0,318.32
+2025-04-12,Hauts-de-France,Analytics Lite,Vente directe,3,29.0,51.11
+2025-04-12,Auvergne-Rhône-Alpes,Data Connect,Vente directe,1,149.0,87.54
+2025-04-13,Hauts-de-France,Studio Plus,Vente directe,2,59.0,69.33
+2025-04-14,Hauts-de-France,Data Connect,Partenaire,3,149.0,477.48
+2025-04-15,Île-de-France,Studio Plus,Web,4,59.0,252.09
+2025-04-16,Occitanie,Data Connect,Web,1,149.0,159.16
+2025-04-16,Occitanie,Analytics Pro,Vente directe,1,89.0,95.07
+2025-04-16,Île-de-France,Studio Plus,Partenaire,3,59.0,189.07
+2025-04-16,Hauts-de-France,Studio Plus,Vente directe,4,59.0,252.09
+2025-04-17,Hauts-de-France,Analytics Lite,Vente directe,4,29.0,123.91
+2025-04-18,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,6,89.0,570.41
+2025-04-19,Île-de-France,Data Connect,Partenaire,1,149.0,87.54
+2025-04-19,Occitanie,Data Connect,Vente directe,3,149.0,262.61
+2025-04-19,Hauts-de-France,Data Connect,Partenaire,3,149.0,262.61
+2025-04-20,Bretagne,Data Connect,Web,6,149.0,525.23
+2025-04-21,Auvergne-Rhône-Alpes,Analytics Lite,Web,4,29.0,123.91
+2025-04-21,Hauts-de-France,Studio Plus,Vente directe,5,59.0,315.11
+2025-04-21,Bretagne,Analytics Lite,Partenaire,1,29.0,30.98
+2025-04-22,Hauts-de-France,Studio Plus,Web,3,59.0,189.07
+2025-04-22,Auvergne-Rhône-Alpes,Analytics Lite,Web,1,29.0,30.98
+2025-04-22,Hauts-de-France,Data Connect,Web,1,149.0,159.16
+2025-04-23,Auvergne-Rhône-Alpes,Analytics Lite,Partenaire,1,29.0,30.98
+2025-04-23,Hauts-de-France,Analytics Pro,Vente directe,1,89.0,95.07
+2025-04-23,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,4,89.0,380.27
+2025-04-23,Occitanie,Analytics Pro,Partenaire,5,89.0,475.34
+2025-04-24,Occitanie,Data Connect,Web,1,149.0,159.16
+2025-04-24,Île-de-France,Analytics Lite,Web,4,29.0,123.91
+2025-04-24,Hauts-de-France,Analytics Lite,Partenaire,7,29.0,216.84
+2025-04-24,Hauts-de-France,Analytics Lite,Web,3,29.0,92.93
+2025-04-25,Bretagne,Analytics Pro,Web,1,89.0,95.07
+2025-04-25,Occitanie,Studio Plus,Web,4,59.0,252.09
+2025-04-26,Auvergne-Rhône-Alpes,Studio Plus,Web,2,59.0,69.33
+2025-04-26,Île-de-France,Studio Plus,Partenaire,3,59.0,103.99
+2025-04-26,Auvergne-Rhône-Alpes,Studio Plus,Web,3,59.0,103.99
+2025-04-26,Auvergne-Rhône-Alpes,Analytics Pro,Partenaire,5,89.0,261.44
+2025-04-27,Bretagne,Data Connect,Partenaire,4,149.0,350.15
+2025-04-27,Hauts-de-France,Analytics Pro,Vente directe,1,89.0,52.29
+2025-04-27,Hauts-de-France,Studio Plus,Vente directe,2,59.0,69.33
+2025-04-27,Hauts-de-France,Analytics Pro,Web,1,89.0,52.29
+2025-04-28,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,3,59.0,189.07
+2025-04-28,Île-de-France,Studio Plus,Vente directe,2,59.0,126.05
+2025-04-28,Île-de-France,Studio Plus,Web,1,59.0,63.02
+2025-04-28,Bretagne,Data Connect,Partenaire,2,149.0,318.32
+2025-04-29,Hauts-de-France,Data Connect,Web,1,149.0,159.16
+2025-04-29,Bretagne,Analytics Lite,Vente directe,3,29.0,92.93
+2025-04-29,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,4,59.0,252.09
+2025-04-30,Bretagne,Studio Plus,Partenaire,3,59.0,189.07
+2025-04-30,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,4,59.0,252.09
+2025-05-01,Occitanie,Data Connect,Vente directe,3,149.0,487.64
+2025-05-02,Occitanie,Analytics Pro,Web,4,89.0,388.36
+2025-05-02,Hauts-de-France,Studio Plus,Vente directe,4,59.0,257.45
+2025-05-03,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,2,59.0,70.8
+2025-05-03,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,34.8
+2025-05-04,Bretagne,Analytics Pro,Partenaire,1,89.0,53.4
+2025-05-04,Île-de-France,Analytics Lite,Web,3,29.0,52.2
+2025-05-05,Bretagne,Analytics Pro,Partenaire,2,89.0,194.18
+2025-05-05,Hauts-de-France,Studio Plus,Web,2,59.0,128.73
+2025-05-06,Bretagne,Analytics Lite,Partenaire,3,29.0,94.91
+2025-05-06,Île-de-France,Studio Plus,Vente directe,5,59.0,321.82
+2025-05-06,Hauts-de-France,Analytics Pro,Vente directe,3,89.0,291.27
+2025-05-06,Île-de-France,Analytics Lite,Web,4,29.0,126.55
+2025-05-07,Île-de-France,Analytics Pro,Vente directe,2,89.0,194.18
+2025-05-07,Occitanie,Data Connect,Web,2,149.0,325.09
+2025-05-08,Occitanie,Analytics Pro,Vente directe,2,89.0,194.18
+2025-05-09,Hauts-de-France,Studio Plus,Partenaire,3,59.0,193.09
+2025-05-09,Occitanie,Analytics Pro,Partenaire,3,89.0,291.27
+2025-05-10,Hauts-de-France,Studio Plus,Web,3,59.0,106.2
+2025-05-11,Occitanie,Studio Plus,Partenaire,4,59.0,141.6
+2025-05-11,Hauts-de-France,Studio Plus,Web,4,59.0,141.6
+2025-05-11,Hauts-de-France,Analytics Lite,Web,2,29.0,34.8
+2025-05-12,Bretagne,Data Connect,Vente directe,2,149.0,325.09
+2025-05-12,Hauts-de-France,Data Connect,Partenaire,2,149.0,325.09
+2025-05-12,Hauts-de-France,Analytics Lite,Vente directe,4,29.0,126.55
+2025-05-12,Bretagne,Studio Plus,Web,1,59.0,64.36
+2025-05-13,Auvergne-Rhône-Alpes,Data Connect,Web,2,149.0,325.09
+2025-05-13,Île-de-France,Analytics Pro,Vente directe,4,89.0,388.36
+2025-05-14,Bretagne,Studio Plus,Web,3,59.0,193.09
+2025-05-14,Auvergne-Rhône-Alpes,Data Connect,Web,1,149.0,162.55
+2025-05-15,Occitanie,Data Connect,Web,5,149.0,812.73
+2025-05-15,Île-de-France,Data Connect,Web,2,149.0,325.09
+2025-05-16,Bretagne,Data Connect,Vente directe,4,149.0,650.18
+2025-05-16,Occitanie,Analytics Pro,Vente directe,3,89.0,291.27
+2025-05-16,Bretagne,Studio Plus,Web,2,59.0,128.73
+2025-05-17,Hauts-de-France,Studio Plus,Partenaire,3,59.0,106.2
+2025-05-17,Bretagne,Studio Plus,Vente directe,4,59.0,141.6
+2025-05-18,Hauts-de-France,Data Connect,Vente directe,1,149.0,89.4
+2025-05-19,Hauts-de-France,Analytics Lite,Vente directe,2,29.0,63.27
+2025-05-20,Île-de-France,Data Connect,Partenaire,3,149.0,487.64
+2025-05-20,Hauts-de-France,Studio Plus,Web,3,59.0,193.09
+2025-05-20,Occitanie,Studio Plus,Vente directe,3,59.0,193.09
+2025-05-21,Occitanie,Analytics Pro,Partenaire,3,89.0,291.27
+2025-05-21,Bretagne,Analytics Pro,Partenaire,1,89.0,97.09
+2025-05-21,Hauts-de-France,Analytics Lite,Partenaire,3,29.0,94.91
+2025-05-22,Auvergne-Rhône-Alpes,Analytics Pro,Web,2,89.0,194.18
+2025-05-22,Hauts-de-France,Studio Plus,Web,3,59.0,193.09
+2025-05-23,Hauts-de-France,Analytics Lite,Partenaire,4,29.0,126.55
+2025-05-23,Auvergne-Rhône-Alpes,Data Connect,Web,5,149.0,812.73
+2025-05-23,Bretagne,Analytics Lite,Vente directe,3,29.0,94.91
+2025-05-23,Île-de-France,Analytics Pro,Partenaire,3,89.0,291.27
+2025-05-24,Île-de-France,Analytics Pro,Vente directe,1,89.0,53.4
+2025-05-25,Hauts-de-France,Analytics Pro,Partenaire,5,89.0,267.0
+2025-05-25,Occitanie,Analytics Lite,Vente directe,2,29.0,34.8
+2025-05-25,Bretagne,Data Connect,Vente directe,3,149.0,268.2
+2025-05-26,Île-de-France,Data Connect,Vente directe,3,149.0,487.64
+2025-05-27,Hauts-de-France,Analytics Lite,Partenaire,3,29.0,94.91
+2025-05-28,Occitanie,Data Connect,Vente directe,4,149.0,650.18
+2025-05-28,Auvergne-Rhône-Alpes,Analytics Lite,Web,4,29.0,126.55
+2025-05-28,Bretagne,Data Connect,Web,2,149.0,325.09
+2025-05-29,Bretagne,Analytics Pro,Vente directe,2,89.0,194.18
+2025-05-29,Bretagne,Analytics Pro,Partenaire,3,89.0,291.27
+2025-05-30,Hauts-de-France,Studio Plus,Partenaire,3,59.0,193.09
+2025-05-30,Hauts-de-France,Data Connect,Web,2,149.0,325.09
+2025-05-31,Île-de-France,Analytics Lite,Vente directe,3,29.0,52.2
+2025-05-31,Bretagne,Studio Plus,Partenaire,3,59.0,106.2
+2025-05-31,Auvergne-Rhône-Alpes,Analytics Lite,Web,3,29.0,52.2
+2025-05-31,Occitanie,Data Connect,Partenaire,4,149.0,357.6
+2025-06-01,Île-de-France,Studio Plus,Web,2,59.0,72.28
+2025-06-01,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,4,59.0,144.55
+2025-06-01,Hauts-de-France,Data Connect,Vente directe,4,149.0,365.05
+2025-06-01,Île-de-France,Analytics Lite,Partenaire,1,29.0,17.76
+2025-06-02,Hauts-de-France,Data Connect,Partenaire,2,149.0,331.86
+2025-06-03,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,3,59.0,197.11
+2025-06-03,Île-de-France,Studio Plus,Partenaire,4,59.0,262.82
+2025-06-03,Bretagne,Analytics Lite,Vente directe,3,29.0,96.89
+2025-06-03,Hauts-de-France,Data Connect,Vente directe,1,149.0,165.93
+2025-06-04,Hauts-de-France,Analytics Lite,Partenaire,2,29.0,64.59
+2025-06-04,Hauts-de-France,Analytics Pro,Vente directe,2,89.0,198.23
+2025-06-05,Auvergne-Rhône-Alpes,Data Connect,Partenaire,1,149.0,165.93
+2025-06-05,Île-de-France,Studio Plus,Vente directe,2,59.0,131.41
+2025-06-05,Bretagne,Analytics Pro,Partenaire,2,89.0,198.23
+2025-06-05,Île-de-France,Studio Plus,Web,1,59.0,65.7
+2025-06-06,Île-de-France,Analytics Lite,Web,5,29.0,161.48
+2025-06-06,Bretagne,Analytics Lite,Vente directe,1,29.0,32.3
+2025-06-07,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,1,59.0,36.14
+2025-06-07,Occitanie,Data Connect,Vente directe,1,149.0,91.26
+2025-06-07,Occitanie,Data Connect,Web,5,149.0,456.31
+2025-06-08,Auvergne-Rhône-Alpes,Studio Plus,Partenaire,1,59.0,36.14
+2025-06-09,Île-de-France,Data Connect,Vente directe,5,149.0,829.66
+2025-06-10,Occitanie,Analytics Pro,Web,1,89.0,99.11
+2025-06-10,Occitanie,Analytics Lite,Vente directe,1,29.0,32.3
+2025-06-10,Bretagne,Studio Plus,Partenaire,3,59.0,197.11
+2025-06-11,Auvergne-Rhône-Alpes,Analytics Lite,Vente directe,2,29.0,64.59
+2025-06-11,Occitanie,Studio Plus,Partenaire,1,59.0,65.7
+2025-06-11,Auvergne-Rhône-Alpes,Analytics Lite,Web,2,29.0,64.59
+2025-06-11,Île-de-France,Analytics Pro,Vente directe,5,89.0,495.57
+2025-06-12,Bretagne,Analytics Lite,Web,2,29.0,64.59
+2025-06-13,Bretagne,Analytics Lite,Partenaire,1,29.0,32.3
+2025-06-14,Bretagne,Analytics Lite,Partenaire,1,29.0,17.76
+2025-06-14,Auvergne-Rhône-Alpes,Data Connect,Web,3,149.0,273.79
+2025-06-14,Auvergne-Rhône-Alpes,Studio Plus,Vente directe,1,59.0,36.14
+2025-06-14,Bretagne,Data Connect,Vente directe,1,149.0,91.26
+2025-06-15,Occitanie,Analytics Pro,Web,4,89.0,218.05
+2025-06-15,Île-de-France,Studio Plus,Web,2,59.0,72.28
+2025-06-15,Hauts-de-France,Data Connect,Web,2,149.0,182.52
+2025-06-16,Île-de-France,Studio Plus,Vente directe,3,59.0,197.11
+2025-06-16,Hauts-de-France,Data Connect,Web,1,149.0,165.93
+2025-06-17,Hauts-de-France,Studio Plus,Partenaire,1,59.0,65.7
+2025-06-17,Occitanie,Data Connect,Partenaire,1,149.0,165.93
+2025-06-17,Île-de-France,Analytics Lite,Vente directe,4,29.0,129.18
+2025-06-17,Île-de-France,Data Connect,Vente directe,2,149.0,331.86
+2025-06-18,Hauts-de-France,Analytics Lite,Web,1,29.0,32.3
+2025-06-18,Occitanie,Data Connect,Partenaire,3,149.0,497.8
+2025-06-18,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,99.11
+2025-06-18,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,3,89.0,297.34
+2025-06-19,Occitanie,Data Connect,Web,2,149.0,331.86
+2025-06-19,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,1,89.0,99.11
+2025-06-19,Occitanie,Studio Plus,Web,1,59.0,65.7
+2025-06-20,Île-de-France,Analytics Lite,Partenaire,1,29.0,32.3
+2025-06-20,Auvergne-Rhône-Alpes,Analytics Pro,Vente directe,3,89.0,297.34
+2025-06-20,Bretagne,Analytics Lite,Partenaire,4,29.0,129.18
+2025-06-21,Auvergne-Rhône-Alpes,Studio Plus,Web,1,59.0,36.14
+2025-06-21,Île-de-France,Data Connect,Web,4,149.0,365.05
+2025-06-22,Bretagne,Studio Plus,Partenaire,3,59.0,108.41
+2025-06-22,Hauts-de-France,Data Connect,Web,1,149.0,91.26
+2025-06-23,Bretagne,Studio Plus,Partenaire,3,59.0,197.11
+2025-06-23,Occitanie,Analytics Lite,Partenaire,1,29.0,32.3
+2025-06-23,Occitanie,Studio Plus,Vente directe,2,59.0,131.41
+2025-06-23,Occitanie,Analytics Pro,Partenaire,4,89.0,396.45
