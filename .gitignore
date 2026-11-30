@@ -14,3 +14,8 @@ src-tauri/binaries/
 src-tauri/.pyinstaller/
 
 icons-preview.png
+
+# Artefacts locaux
+*.pid
+*.egg-info/
+artifacts/

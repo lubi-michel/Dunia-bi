@@ -59,7 +59,11 @@ def test_dataset_flow_import_preview_execute(client: TestClient):
     }
     result = client.post("/api/v1/analyze/execute", json={"plan": plan})
     assert result.status_code == 200, result.text
-    assert result.json()["rows"][0]["ca"] > 0
+    body = result.json()
+    assert body["rows"][0]["ca"] > 0
+    # Le résultat expose l'aperçu Pandas et le type de graphique conseillé
+    assert body["meta"]["chart_type"] == "kpi"
+    assert 'pd.DataFrame([{"ca":' in body["meta"]["pandas"]
 
 
 def test_invalid_plan_returns_422_with_issues(client: TestClient):

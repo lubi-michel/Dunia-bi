@@ -70,6 +70,10 @@ def test_generate_plan_returns_validated_plan(registry: DatasetRegistry, sales_d
     assert response.plan.dataset == sales_dataset.dataset_id  # forcé par le moteur
     assert response.rationale == "Comparaison des régions"
     assert response.provider == "fake"
+    # L'aperçu Pandas et la visualisation conseillée accompagnent le plan
+    assert response.pandas and 'df.groupby("region"' in response.pandas
+    assert ".agg(ca=(\"chiffre_affaires\", \"sum\"))" in response.pandas
+    assert response.chart_type == "bar"
     # Le contexte envoyé contient bien le schéma et le catalogue
     user_msg = provider.calls[0][-1]["content"]
     assert "chiffre_affaires" in user_msg and "group_aggregate" in user_msg

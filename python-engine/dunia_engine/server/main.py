@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import secrets
+import socket
 import sys
 
 import uvicorn
@@ -30,8 +31,29 @@ def main() -> None:
     token = None if args.no_token else (args.token or secrets.token_urlsafe(24))
     app = create_app(token=token)
 
+    # On lie NOUS-MÊMES la socket, avant d'annoncer quoi que ce soit, puis on
+    # la passe à uvicorn. Deux garanties :
+    #  - avec `--port 0` (noyau Tauri) l'URL annoncée est le port réellement
+    #    réservé, et personne ne peut le voler entre le sondage et le bind ;
+    #  - `ENGINE_READY` signifie « le port écoute déjà ». Avant, la ligne
+    #    partait avant `uvicorn.run` : le frontend interrogeait /health
+    #    pendant le démarrage d'uvicorn, recevait un refus de connexion et
+    #    restait bloqué sur « Hors ligne » (très visible sous Windows).
+    sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    try:
+        sock.bind((args.host, args.port))
+    except OSError as exc:
+        sys.stderr.write(
+            f"DUNIA engine : impossible d'écouter sur {args.host}:{args.port} "
+            f"({exc.strerror or exc}). Un autre moteur tourne-t-il déjà ?\n"
+        )
+        raise SystemExit(2) from exc
+    port = int(sock.getsockname()[1])
+    sock.listen(128)
+
     payload = {
-        "url": f"http://{args.host}:{args.port}",
+        "url": f"http://{args.host}:{port}",
         "token": token,
         "version": __version__,
         "data_dir": str(config.DATA_DIR),
@@ -40,7 +62,9 @@ def main() -> None:
     print(f"ENGINE_READY {json.dumps(payload)}", flush=True)
     sys.stderr.write(f"DUNIA engine {__version__} sur {payload['url']}\n")
 
-    uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
+    config_ = uvicorn.Config(app, log_level="warning")
+    server = uvicorn.Server(config_)
+    server.run(sockets=[sock])
 
 
 if __name__ == "__main__":

@@ -15,6 +15,11 @@ FILTER_OPERATORS = [
 ]
 TIME_GRAINS = ["day", "week", "month", "quarter", "year"]
 
+# Traduction du catalogue vers Pandas : partagée par l'exécution (execute.py)
+# et par l'affichage du plan (render.py).
+PANDAS_FUNCS = {"avg": "mean", "count_distinct": "nunique"}
+PERIOD_FREQ = {"day": "D", "week": "W", "month": "M", "quarter": "Q", "year": "Y"}
+
 OPERATIONS: dict[str, str] = {
     "describe": "Statistiques descriptives par colonne (types, manquants, uniques, min/mean/max...).",
     "filter": "Sélection de lignes via filtres + tri + limit.",

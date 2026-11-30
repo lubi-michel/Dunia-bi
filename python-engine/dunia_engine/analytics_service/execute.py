@@ -20,13 +20,9 @@ from ..contracts import (
     ResultMeta,
 )
 from ..data_service import storage
+from .catalog import PERIOD_FREQ, PANDAS_FUNCS
+from .render import plan_to_pandas, suggest_chart_type
 from .validate import metric_alias
-
-# Codes de fréquence attendus par Series.dt.to_period (Period, pas offset)
-_PERIOD_FREQ = {"day": "D", "week": "W", "month": "M", "quarter": "Q", "year": "Y"}
-
-# Noms de fonctions attendus par Pandas (notre catalogue reste métier)
-_PANDAS_FUNCS = {"avg": "mean", "count_distinct": "nunique"}
 
 
 class ExecutionError(RuntimeError):
@@ -104,7 +100,7 @@ def _aggregate(df: pd.DataFrame, group_by: list[str], metrics) -> pd.DataFrame:
         agg_map = {}
         for m in metrics:
             alias = metric_alias(m)
-            agg_map[alias] = (m.column, _PANDAS_FUNCS.get(m.function, m.function))
+            agg_map[alias] = (m.column, PANDAS_FUNCS.get(m.function, m.function))
         result = grouped.agg(**agg_map).reset_index()
     else:
         row = {}
@@ -203,12 +199,12 @@ def _op_corr(df: pd.DataFrame, plan: AnalysisPlan) -> pd.DataFrame:
 def _op_trend(df: pd.DataFrame, plan: AnalysisPlan) -> pd.DataFrame:
     out = apply_filters(df, plan.filters)
     dates = pd.to_datetime(out[plan.date_column], errors="coerce")
-    out = out.assign(_period=dates.dt.to_period(_PERIOD_FREQ[plan.grain]))
+    out = out.assign(_period=dates.dt.to_period(PERIOD_FREQ[plan.grain]))
     out = out[out["_period"].notna()]
     grouped = out.groupby("_period", dropna=True, observed=True)
     if len(grouped) > MAX_GROUPS:
         raise ExecutionError(f"Trop de périodes ({len(grouped)} > {MAX_GROUPS}) : réduisez la granularité.")
-    agg_map = {metric_alias(m): (m.column, _PANDAS_FUNCS.get(m.function, m.function)) for m in plan.metrics}
+    agg_map = {metric_alias(m): (m.column, PANDAS_FUNCS.get(m.function, m.function)) for m in plan.metrics}
     result = grouped.agg(**agg_map).reset_index()
     result["period"] = result["_period"].astype(str)
     result = result.drop(columns=["_period"]).sort_values("period")
@@ -257,5 +253,7 @@ def execute_plan(plan: AnalysisPlan, df: pd.DataFrame, meta: DatasetMeta) -> Ana
             duration_ms=duration_ms,
             row_count=len(rows),
             truncated=truncated,
+            pandas=plan_to_pandas(plan, meta),
+            chart_type=suggest_chart_type(plan, meta),
         ),
     )

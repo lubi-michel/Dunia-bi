@@ -60,6 +60,12 @@ class DatasetPreview(BaseModel):
 # Analytics & Intelligence Service — plans d'analyse
 # ---------------------------------------------------------------------------
 
+# Type de visualisation : partagé par les réponses IA (chart_type conseillé)
+# et par les widgets du dashboard. Défini ici, avant les modèles qui l'utilisent.
+WidgetType = Literal[
+    "kpi", "bar", "line", "pie", "donut", "scatter", "table", "heatmap", "histogram"
+]
+
 AnalysisOperation = Literal[
     "describe", "filter", "group_aggregate", "kpi", "corr", "trend"
 ]
@@ -124,6 +130,9 @@ class ResultMeta(BaseModel):
     duration_ms: int
     row_count: int
     truncated: bool = False
+    # Aperçu du plan exécuté (affichage) + visualisation conseillée
+    pandas: str | None = None
+    chart_type: WidgetType | None = None
 
 
 class AnalysisResult(BaseModel):
@@ -161,6 +170,10 @@ class PlanGenerationResponse(BaseModel):
     contract_version: ContractVersion = "1"
     plan: AnalysisPlan
     rationale: str | None = None
+    # Aperçu lisible du code Pandas équivalent au plan (affichage uniquement)
+    pandas: str | None = None
+    # Type de graphique conseillé pour visualiser le résultat attendu
+    chart_type: WidgetType | None = None
     provider: str
     model: str
 
@@ -182,11 +195,6 @@ class ExplainResponse(BaseModel):
 # ---------------------------------------------------------------------------
 # Visualization & Workspace Service
 # ---------------------------------------------------------------------------
-
-WidgetType = Literal[
-    "kpi", "bar", "line", "pie", "donut", "scatter", "table", "heatmap", "histogram"
-]
-
 
 class WidgetQuery(BaseModel):
     """Configuration analytique d'un widget (contrat, pas du code)."""

@@ -12,6 +12,7 @@ import re
 from typing import Any
 
 from ..analytics_service.catalog import build_catalog_context
+from ..analytics_service.render import plan_to_pandas, suggest_chart_type
 from ..analytics_service.validate import PlanValidationError, validate_plan
 from ..contracts import (
     AIStatus,
@@ -124,7 +125,12 @@ class AIService:
             rationale = repaired_rationale or rationale
 
         return PlanGenerationResponse(
-            plan=plan, rationale=rationale, provider=provider.name, model=provider.model
+            plan=plan,
+            rationale=rationale,
+            pandas=plan_to_pandas(plan, meta),
+            chart_type=suggest_chart_type(plan, meta),
+            provider=provider.name,
+            model=provider.model,
         )
 
     def _parse_and_validate(self, raw: str, meta):

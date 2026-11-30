@@ -123,6 +123,10 @@ export interface ResultMeta {
   duration_ms: number;
   row_count: number;
   truncated: boolean;
+  /** Aperçu du plan exécuté (affichage uniquement, jamais exécuté) */
+  pandas: string | null;
+  /** Type de graphique conseillé pour visualiser ce résultat */
+  chart_type: WidgetType | null;
 }
 
 export interface AnalysisResult {
@@ -153,6 +157,10 @@ export interface PlanGenerationResponse {
   contract_version: "1";
   plan: AnalysisPlan;
   rationale: string | null;
+  /** Aperçu lisible du code Pandas équivalent au plan (affichage uniquement) */
+  pandas: string | null;
+  /** Type de graphique conseillé pour visualiser le résultat attendu */
+  chart_type: WidgetType | null;
   provider: string;
   model: string;
 }
