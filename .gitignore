@@ -19,3 +19,4 @@ icons-preview.png
 *.pid
 *.egg-info/
 artifacts/
+/freebuff-sites-build/
