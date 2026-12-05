@@ -274,7 +274,7 @@ export function AnalysisStudioPage() {
                   ) : null}
                 </div>
                 {planPandas ? (
-                  <pre className="overflow-x-auto whitespace-pre text-[11px] leading-relaxed">
+                  <pre className="overflow-x-auto whitespace-pre font-mono text-[11px] leading-relaxed">
                     {planPandas}
                   </pre>
                 ) : null}

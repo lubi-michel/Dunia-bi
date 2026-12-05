@@ -1,4 +1,7 @@
 @import "tailwindcss";
+/* Inter + JetBrains Mono servies depuis public/fonts : la typographie
+   déclarée plus bas est réellement appliquée, sans accès réseau (Tauri). */
+@import "./fonts.css";
 
 /* Mode sombre piloté par la classe .dark sur <html> */
 @custom-variant dark (&:where(.dark, .dark *));
