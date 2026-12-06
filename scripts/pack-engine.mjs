@@ -18,8 +18,8 @@
  * Prérequis : PyInstaller dans l'interpréteur utilisé
  *   .venv\Scripts\python.exe -m pip install pyinstaller
  */
-import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, renameSync, rmSync, statSync } from "node:fs";
+import { spawn, spawnSync } from "node:child_process";
+import { existsSync, mkdirSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -111,9 +111,19 @@ if (probe.status !== 0) {
 mkdirSync(outDir, { recursive: true });
 const work = path.join(root, "src-tauri", ".pyinstaller");
 rmSync(work, { recursive: true, force: true });
+// Recréé tout de suite : le journal d'échec est écrit ici même si PyInstaller
+// n'a rien eu le temps de produire.
+mkdirSync(work, { recursive: true });
 
 console.log(`[pack] cible ${triple} — PyInstaller ${probe.stdout.trim()} via ${python}`);
-const build = spawnSync(
+console.log("[pack] construction du sidecar : plusieurs minutes, journal ci-dessous");
+
+// La sortie de PyInstaller est retransmise en direct *et* conservée : sans
+// cela, l'erreur réelle défile au milieu de centaines de lignes de hooks et
+// il ne reste que « échec de PyInstaller », inexploitable.
+const logPath = path.join(work, "pack.log");
+let transcript = "";
+const build = spawn(
   python,
   [
     "-m",
@@ -137,12 +147,32 @@ const build = spawnSync(
     "uvicorn",
     entry,
   ],
-  { cwd: root, stdio: "inherit" },
+  { cwd: root, stdio: ["inherit", "pipe", "pipe"] },
 );
 
-if (build.status !== 0) {
-  console.error("[pack] échec de PyInstaller (voir la sortie ci-dessus).");
-  process.exit(build.status ?? 1);
+const forward = (stream, sink) =>
+  stream.on("data", (chunk) => {
+    transcript += chunk.toString("utf8");
+    sink.write(chunk);
+  });
+forward(build.stdout, process.stdout);
+forward(build.stderr, process.stderr);
+
+const status = await new Promise((resolve) => {
+  build.on("close", (code) => resolve(code ?? 1));
+  build.on("error", (err) => {
+    transcript += `\n[pack] ${err.message}\n`;
+    resolve(1);
+  });
+});
+writeFileSync(logPath, transcript);
+
+if (status !== 0) {
+  const tail = transcript.split(/\r?\n/).filter(Boolean).slice(-40).join("\n");
+  console.error("\n[pack] échec de PyInstaller. Dernières lignes :\n");
+  console.error(tail);
+  console.error(`\n[pack] journal complet : ${path.relative(root, logPath)}`);
+  process.exit(status);
 }
 
 const produced = path.join(work, "dist", `dunia-engine${suffix}`);
